@@ -5,6 +5,7 @@ This is a place for notes and decisions made during the meeting of Scrum Masters
 #### Agenda
 - Squash Merging
 - Tags in issues to distinguish User Stories, Tasks, etc.
+- Protected Branches
 - Definition of Done (see lecture slides for proposals)
   - Code review
 - Cross-team blockers/dependencies/solutions
