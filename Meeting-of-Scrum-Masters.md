@@ -1,0 +1,1 @@
+This is a place for notes and decisions made during the meeting of Scrum Masters.
