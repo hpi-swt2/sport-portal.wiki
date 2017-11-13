@@ -1,1 +1,10 @@
 This is a place for notes and decisions made during the meeting of Scrum Masters.
+
+## Meeting 1
+
+#### Agenda
+- Squash Merging
+- Tags in issues to distinguish User Stories, Tasks, etc.
+- Definition of Done (see lecture slides for proposals)
+  - Code review
+- Cross-team blockers/dependencies/solutions
