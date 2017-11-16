@@ -9,3 +9,4 @@ This is a place for notes and decisions made during the meeting of Scrum Masters
 - Definition of Done (see lecture slides for proposals)
   - Code review
 - Cross-team blockers/dependencies/solutions
+- Protected Branches
