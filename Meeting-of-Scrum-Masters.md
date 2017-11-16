@@ -10,3 +10,4 @@ This is a place for notes and decisions made during the meeting of Scrum Masters
   - Code review
 - Cross-team blockers/dependencies/solutions
 - Protected Branches
+- Branch naming: https://help.waffle.io/wafflebot-basics/getting-started-with-the-wafflebot/how-to-use-wafflebot
