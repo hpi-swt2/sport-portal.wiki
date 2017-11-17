@@ -4,8 +4,10 @@ This is a place for notes and decisions made during the meeting of Scrum Masters
 
 #### Agenda
 - Squash Merging
-- Tags in issues to distinguish User Stories, Tasks, etc.
+- Branching
 - Protected Branches
+- Reviews, wie viele und wer?
+- Tags in issues to distinguish User Stories, Tasks, etc.
 - Definition of Ready
 - Definition of Done (see lecture slides for proposals)
   - Code review
