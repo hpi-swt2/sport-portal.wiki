@@ -21,7 +21,6 @@ Agenda and sum up of the Scrum master meeting from the 17th November
   - Soll nicht umgesetzt werden, da es nach Erfahrungen des Teaching Teams aus den Vorjahren zu mehr Problemen als Vorteilen führte. Vor allem cherry picking scheint ein Problem gewesen zu sein.
 - **Branching**
   - Feature Branches sollen eingesetzt werden.
-    - Fabian Stolps Team will weiterhin Trunking einsetzen, allerdings auf einem parallelem Branch zum Dev, in dem dieser regelmäßig reingezogen wird.
   - Bevor dem PO die Features zur Abnahme vorgelegt werden sollte der Dev in den Feature Branch gemerget werden um zu zeigen, dass es nicht nur in der lokalen Umgebung funktioiniert
   - Ein Branch pro User story, Task sind keine eigenen Issues mit Branches mehr.
     - Verhindert einzelne loose Tasks auf dem Dev, die (bestenfalls) nicht refenziert werden oder (schlimmstenfalls) in's Leere führen.
