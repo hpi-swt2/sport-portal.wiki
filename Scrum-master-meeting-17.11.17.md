@@ -52,7 +52,6 @@ Agenda and sum up of the Scrum master meeting from the 17th November
   - Scrum master stellen Kontakt zwischen Devs her. Bei dringenden Sachen auch außerhalb bestehender Meetings.
 - **Branch naming:** https://help.waffle.io/wafflebot-basics/getting-started-with-the-wafflebot/how-to-use-wafflebot
   - Einigung auf gemeinsames Format: #\<nr\>/\<teamname\>/\<feature-name\>
-  - gibt noch Probleme mit der Erkennung durch Wafflebot, wird vielleicht noch mal geändert, wir sind dran.
 - **cucumber.io**
   - Das Team um Markus Brand probiert es aus und berichtet in folgenden Meetings über ihre Erfahrungen.
   - Die SMs sind angehalten sich mit ihren Teams noch mal zu beraten ob sie es einsetzen wollen.
