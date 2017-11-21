@@ -5,6 +5,7 @@ Agenda and sum up of the Scrum master meeting from the 24th November
 - Fehlende Locals
 - Wann kommt eine Änderung in den Master
 - DoD --> merge vor okay von PO? (nur POs dürfen mergen?)
+- Raute am Anfang der Branch Namen führt zu schwerer gut Handhabung  in der Konsole
 
 
 
