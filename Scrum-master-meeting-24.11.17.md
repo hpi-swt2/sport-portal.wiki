@@ -1,7 +1,10 @@
 Agenda and sum up of the Scrum master meeting from the 24th November
 
 #### Agenda
-
+- Glossar
+- Fehlende Locals
+- Wann kommt eine Änderung in den Master
+- DoD --> merge vor okay von PO?
 
 
 
