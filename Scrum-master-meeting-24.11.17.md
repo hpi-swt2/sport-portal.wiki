@@ -6,6 +6,7 @@ Agenda and sum up of the Scrum master meeting from the 24th November
 - Wann kommt eine Änderung in den Master
 - DoD --> merge vor okay von PO? (nur POs dürfen mergen?)
 - Raute am Anfang der Branch Namen führt zu schwerer git Handhabung  in der Konsole
+- I18N Englisch oder Deutsch: laut POs Deutsch vs. bestehende Seite Englisch
 - Struktur der i18n YAMLs
 
 
