@@ -1,5 +1,5 @@
 
-**TOP 1: Gruppenfoto!** <br>
+**TOP 1: Gruppenfoto!**  
 \*click\*
 
 **TOP 2: Q&A SM Beschlüsse**
