@@ -2,7 +2,7 @@ Agenda and sum up of the Scrum master meeting from the 24th November
 
 #### Agenda
 - Glossar
-- [Linkliste](../Linkliste)
+- [Linkliste](Linkliste)
 - Fehlende Locals
 - Wann kommt eine Änderung in den Master
 - DoD --> merge vor okay von PO? (nur POs dürfen mergen?)
