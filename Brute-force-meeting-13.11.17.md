@@ -1,5 +1,5 @@
 **TOP 1: Vorstellung der Vision**
-- Simplyfiy the entire organication process of sport events
+- Simplify the entire organization process of sport events
 - Bisheriger Prozess über meinSpielplan
   - Bisher hat der Organisator den gesamten Aufwand (nur er kann Daten eintragen)
 - Spielplan: wer, wann, gegen wen?
