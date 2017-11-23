@@ -10,7 +10,7 @@ Agenda and sum up of the Scrum master meeting from the 24th November
   - Fehlende Locals
   - I18N Englisch oder Deutsch: laut POs Deutsch vs. bestehende Seite Englisch
   - Struktur der i18n YAMLs
-    - en-locale löschen wegen Problemen mit 'translation missing'?
+    - en-locale löschen wegen Problemen mit 'translation missing' vs feature files testen auf Englisch?
 - Mobile-Optimierung: laut POs sollte das für neue Features passieren vs. bestehende Seite nicht wirklich responsive
 - http://danger.systems/ruby/ für das Checken von Konventionen (z.b. korrektes Branch Naming) etc.
 - Verfahren bei Bugs im Pull Request? -> Neuer Branch? 
