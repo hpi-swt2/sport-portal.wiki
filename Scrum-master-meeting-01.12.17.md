@@ -1,1 +1,0 @@
-- Wie kommunizieren, dass PR noch nicht gemergt werden soll, obwohl Review und Tests schon erfolgt sind?
