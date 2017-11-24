@@ -5,4 +5,3 @@
 
 ## Useful stuff:
 - [Linkliste](Linkliste)
-- [Glossary](Glossary) (Coming soon)
