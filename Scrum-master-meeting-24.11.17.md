@@ -5,6 +5,7 @@ Organisatorisches:
 - Glossar
 - [Linkliste](Linkliste)
 - Duplikate
+- Schnittstelle zu POs
 
 Branches & Branching
 - Verfahren bei Bugs im Pull Request?
