@@ -75,7 +75,7 @@ Features
     - Wir halten eine Implementierung im Nachinein für deutlich aufwendiger, währenddessen sorgt aber für mindestens 1/3 an Mehraufwand, wodurch natürlich weniger Features bearbeitet werden können
     - Wir sind ebenfalls der Meinung, dass die Unterstützung von Mobilgeräten ein wesentliches Feature für ein Sportportal ist.
     - Wir würden uns sehr freuen, wenn die POs in der Sache eine, über alle Teams hinweg, einheitliche Entscheidung treffen könnten, da wir eine nur teilweise Umsetzung für nicht zielführend halten.
-  - Feststellung: Der Application Stub ist in Theorie bereits responsive, allerdings fehlt ein Header
+  - Feststellung: Der Application Stub ist in Theorie bereits responsive, allerdings fehlt ein Header (Edit: mittlerweile gefixt durch #116)
 - Authorisierung und Authentifizierung
   - Es wird das Gem CanCanCan eingesetzt
   - die Rechte und Rollen werden über ein zentrales Ability File definiert. Änderungen und Erweiterungen von Nutzerrechten sollten dort vorgenommen werden
