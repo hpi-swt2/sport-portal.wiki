@@ -19,3 +19,6 @@ The system should just as easy to use on mobile devices (tablets and smartphones
 
 ## Internationalization
 The system should be easy to translate for future developers. The default language should be *German*.
+
+## Security
+Of course, the system should protect the users data. Only users who have permissions as defined in the functional requirements should have access to the data according to these permissions.
