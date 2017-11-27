@@ -1,0 +1,73 @@
+- Nicht-funktionale Anforderungen
+  - International, Mobile Support, ...
+  - Auf Wiki veröffentlichen
+- Organisatorisches
+  - GitHub Issue Labeling
+    - Taggen User Stories mit Epic Label
+    - konsistentes Namensschema (<label type> <label name>)
+    - Pius benennt nach einheitlichem Schema um
+  - Meetings
+    - 2x 90 Minuten? –> 4 Stunden Meeting (50% der Zeit/Woche)
+    - Mehr als Freitag treffen?
+      - Es wird wenig Zeit geben, wo alle Zeit haben –> Subteams, für parallel zu arbeiten, bessere Zeiten und mehr effizienz
+      - Nächste Woche gibt es kein Freitag: Wann synchronisieren wir uns? Wir wollen besprechen, was nun alles fertig ist und in den Sprint genommen wurde. Meeting um 16 Uhr am Samstag (Marcel kann nicht –> gutes Protokoll) via Skype/Hangouts.
+      - Subteams bilden wir bei der Definition der Anforderungen
+  - Design –> Vorschlag an Scrum Master
+    - Möglichkeit 1: Eigenes Design-Team (aus jedem Team ein Design-Zuständiger)
+    - –> Letztes Jahr wurde es so gemacht und es hat gut funktioniert (gemäß Frede)
+    - Möglichkeit 2 (Picked): Nur ein (ganzes) Team kümmert sich um Design
+      - Diese Lösung hätte einfacherer Kommunikation
+      - Dima’s Team –> solange Team nicht explizit widerspricht
+      - Material Design
+    - POs geben Mockups und Design-Team sorgen sich um einheitliches Design oder PO gibt Design maßgeblich vor (Picked)
+    - Andere Teams: Sehr allgemeine Mockups (rein funktional), packen UI Elemente einfach rein –> Design-Team ordnet sie an
+  - Kommunikation mit Scrum Master –> Vorschlag an Scrum Master
+    - SM- und PO-Vertreter (jeweils einer) treffen sich zum Mittag und tauschen sich über Neuigkeiten aus
+- User Experience –> User Journeys
+  - User Flow –> Die Rolle eines Nutzers mit Ziel annehmen und Prozess durchgehen, um Ziel zu erreichen
+    - Aufzeichnen (Aktivitätsdiagramme und visuell mit Mockups)
+    - Testen (Verifizieren)
+  - Einheitliches Konzept
+  - Die wichtigsten User Journeys konkret definieren –> allgemeines Interaktionsmodell definieren
+  - User Journey –> Epic übergreifend; momentan zu wenig Funktionalität, um zu erfüllen –> Als Ziele erstellen
+  - –> Ziel: Heute mit Arian erstellen
+- Anforderungen 2. Sprint
+  - Ziel: MVP Fertigstellen
+  - Events –> Liga
+    - Schweizer System	Marcel
+    - Tabelle (Rankings)	Svitlana
+    - Zeit: Spieltage		Marcel
+    - Gewinner		Svitlana
+    - Team Joinen		Pius
+    - Ergebnisänderung bis Ende des Spieltages (oder des Events? –> Kann der Organisator Event schließen)
+  - Events –> Turniere		Merlin
+    - Erstellen
+    - Spielerpaarung/Spielplan
+    - Tabelle
+    - Gewinner
+  - (Events –> Rangliste)		Pius
+  - Teams
+    - In Team einladen (E-Mail Link)
+    - (Teambenachrichtigungen –> Low Prio.)
+  - Matches
+    - Sätze			Jonas
+    - Terminabstimmung	Jonas
+    - Ergebniseintragung	Marcel (schon fertig)
+      - (Eintragungsverifizierung: Durch Organisator, durch Gegner)
+- Treffen mit Arian
+  - Nächste Woche müssten wir ein Meeting mit dem Kunden organisieren
+  - Am wichtigsten ist, dass Liga fertig ist
+  - Design
+    - Es wäre gut, wenn später jedes Team einen Designexperten hat
+    - Dimitris Team macht ein Design im nächsten Sprint, was dann im Sprint 3 implementiert wird
+      - Die Teams müssen dann gucken, dass die Design Leute mit dem Design Team kommunizieren müssen
+    - Das Design vom Kunden abnehmen lassen z.B per Mail bevor man es implementiert
+  - User Journey
+    - Möglichkeiten
+      - Ich will an einer Liga teilnehmen
+      - Ich möchte eine Liga erstellen
+  - Review Meeting
+    - Wir wissen, welche Stories im Sprint Backlog waren
+      - Dann gehen wir Stück für Stück die Stories durch
+      - Wenn es nicht so ist wie man sich das vorgestellt hat
+        - Eventuell eine neue User Story schreiben
