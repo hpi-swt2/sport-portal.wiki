@@ -2,7 +2,7 @@
 - [Meetings of Scrum Masters](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-of-Scrum-Masters)
 - [Meetings of Team Brute force](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-of-Team-Brute-Force)
 - [Meetings of POs] (https://github.com/hpi-swt2/sport-portal/wiki/Meetings-POs)
-)
+
 
 ## Useful stuff:
 - [Linkliste](Linkliste)
