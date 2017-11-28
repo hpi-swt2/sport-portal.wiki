@@ -15,7 +15,7 @@ The system we are developing is a web application and should therefore be reacti
 There should be no additional documentation, which a user of the system needs to read, in order to be able to use the system.
 
 ## Mobile Support
-The system should just as easy to use on mobile devices (tablets and smartphones) as on desktop devices.
+The system should be just as easy to use on mobile devices (tablets and smartphones) as on desktop devices.
 
 ## Internationalization
 The system should be easy to translate for future developers. The default language should be *German*.
