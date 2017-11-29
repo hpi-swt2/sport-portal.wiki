@@ -3,3 +3,4 @@
 - Verhalten bei Finden von Bugs auf dem dev
 - Strukturierung der i18n YAMLs
 - An die POs: Browserunterstützung
+- Guidelines für Tests (before/after, user sign in)
