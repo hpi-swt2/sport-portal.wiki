@@ -1,2 +1,3 @@
 - Unterschiedlicher Kenntnisstand zu Migrations
 - Anzahl Spaces pro Tab
+- Verhalten bei Finden von Bugs auf dem dev
