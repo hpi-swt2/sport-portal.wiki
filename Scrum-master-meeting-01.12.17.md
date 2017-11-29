@@ -1,2 +1,2 @@
 - Unterschiedlicher Kenntnisstand zu Migrations
-- Anzahl Spaces pro Tab (seriously!)
+- Anzahl Spaces pro Tab
