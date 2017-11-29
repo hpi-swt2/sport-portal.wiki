@@ -1,3 +1,5 @@
 - Unterschiedlicher Kenntnisstand zu Migrations
 - Anzahl Spaces pro Tab
 - Verhalten bei Finden von Bugs auf dem dev
+- Strukturierung der i18n YAMLs
+- An die POs: Browserunterstützung
