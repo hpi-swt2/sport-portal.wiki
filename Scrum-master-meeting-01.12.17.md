@@ -3,4 +3,6 @@
 - Verhalten bei Finden von Bugs auf dem dev
 - Strukturierung der i18n YAMLs
 - An die POs: Browserunterstützung
-- Guidelines für Tests (before/after, user sign in)
+- Guidelines für Tests (before/after, user creation / sign in, gerade bei Merging)
+- Konsequente Nutzung von i18n in allen Teams (auch in Tests)
+- Code Reviews über Teamgrenzen hinweg
