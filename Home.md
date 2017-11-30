@@ -5,5 +5,5 @@
 
 
 ## Useful stuff:
-- [Who does what] (https://github.com/hpi-swt2/sport-portal/wiki/Who-does-what)
+- [Who does what](https://github.com/hpi-swt2/sport-portal/wiki/Who-does-what)
 - [Linkliste](Linkliste)
