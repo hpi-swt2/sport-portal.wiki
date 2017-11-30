@@ -15,7 +15,7 @@ We want to...
 ## Team Bruteforce
 We want to...
 * refine the basic playing schedule from Sprint 1
-* playing schedule will now be calculated with joined players, rather than "mockup" teams
+* calculate the playing schedule based on joined players, rather than "mockup" teams
 * build support for the double round-robin system
 
 # Sprint 3
