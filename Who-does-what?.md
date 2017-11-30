@@ -3,8 +3,8 @@ If you miss your goals please add (continue in next sprint | (small|medium|large
 
 | Team/Sprint | Team Marcel | Team Pius | Team Jonas | Team Merlin | Team Svitlana | Team Dmitrii |
 |------------|------------|------------|------------|------------|------------|------------|
-|  Sprint 1  |          | Deadline und Laufzeiten von Events, Eventsseiten sowie das beitreten in Teams durch Einzelspieler (ctd. next sprint) |          |          |          |          |
-|  Sprint 2  |          | Erstellung von Ranglisten Events und Unterstützung, dass Teams Events beitreten können |          |          |          |          |
+|  Sprint 1  |          | Deadline und Laufzeiten von Events, Eventsseiten sowie das beitreten in Teams durch Einzelspieler (ctd. next sprint) |          |          | Creation of teams, roles concept in team, management of teams         |          |
+|  Sprint 2  |          | Erstellung von Ranglisten Events und Unterstützung, dass Teams Events beitreten können |          |          | Enhancement of roles concept and team management, invitation to team, sending emails to team members         |          |
 
 # Sprint 1
 
