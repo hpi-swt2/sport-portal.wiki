@@ -11,6 +11,8 @@ Prozesse:
 Konventionen & Guidelines
 - Anzahl Spaces pro Tab
 - Strukturierung der i18n YAMLs
+- Klammerung bei Methodenaufrufen
+- Key-Value-Notation bei Hashes
 - Guidelines für Tests (before/after, user creation / sign in, gerade bei Merging)
 
 Technisches und Probleme:
