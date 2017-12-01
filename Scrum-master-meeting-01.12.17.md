@@ -18,6 +18,7 @@ Konventionen & Guidelines
 Technisches und Probleme:
 - Unterschiedlicher Kenntnisstand zu Migrations
 - Konsequente Nutzung von i18n in allen Teams (auch in Tests)
+- Nichtdeterministische Tests
 
 Fragen:
 - An die POs: Browserunterstützung
