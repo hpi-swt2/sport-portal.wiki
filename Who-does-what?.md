@@ -14,6 +14,10 @@ We want to...
 * build a create League page where you can specify the attributes and create a new league (continue in next sprint | small changes )
 * build a basic playing schedule which calculates the matches between "mockup" teams in a round robin("jeder gegen jeden") (continue in next sprint | medium changes ) 
 
+## Team divideByZero
+* Build the team profile page (incl. Picture Upload)
+* Dropdown menu
+
 # Sprint 2
 
 ## Team Bruteforce
@@ -21,6 +25,11 @@ We want to...
 * refine the basic playing schedule from Sprint 1
 * calculate the playing schedule based on joined players, rather than "mockup" teams
 * build support for the double round-robin system
+
+## Team divideByZero
+* Suggestion of Appointments
+* E-Mail Notification for an Event
+* Enter values for a Game of five
 
 # Sprint 3
 
@@ -31,6 +40,13 @@ We want to...
 * build support for the swiss system
 * redesign the playing schedule, so that each game-day is shown in a single page
 * build a playing schedule calculation that is based on joined Teams
+
+## Team divideByZero
+* configure the matches for an event
+   * enter the winning mode
+   * enter how many points the winner needs
+   * enter the winning rule
+
 
 # Sprint 4
 
