@@ -15,6 +15,7 @@ We want to...
 * build a basic playing schedule which calculates the matches between "mockup" teams in a round robin("jeder gegen jeden") (continue in next sprint | medium changes ) 
 
 ## Team divideByZero
+We want to...
 * Build the team profile page (incl. Picture Upload)
 * Dropdown menu
 
@@ -27,6 +28,7 @@ We want to...
 * build support for the double round-robin system
 
 ## Team divideByZero
+We want to...
 * Suggestion of Appointments
 * E-Mail Notification for an Event
 * Enter values for a Game of five
@@ -42,6 +44,7 @@ We want to...
 * build a playing schedule calculation that is based on joined Teams
 
 ## Team divideByZero
+We want to...
 * configure the matches for an event
    * enter the winning mode
    * enter how many points the winner needs
