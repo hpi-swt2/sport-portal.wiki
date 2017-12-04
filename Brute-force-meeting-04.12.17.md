@@ -12,7 +12,7 @@
 
 **TOP 4: Migrations**
 
-**TOP 5: Konzeptvorstellung PO
+**TOP 5: Konzeptvorstellung PO**
 
 **TOP 6: Ressourcen für Bugfixing**
 
