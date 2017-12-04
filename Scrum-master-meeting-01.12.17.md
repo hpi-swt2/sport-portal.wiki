@@ -58,7 +58,7 @@ Fragen:
   - Im Zweifelsfall an Rubocop halten
 - Key-Value-Notation bei Hashes
   - Doppelpunktnotationen um den Key von dem Value zu trennen
-  - Der SM Jakob Edding wird mal das ganze Repo "Rubocoppen", damit alles auf einem Stand ist
+  - Der SM Jakob Edding wird mal das ganze Repo "Rubocoppen", damit alles auf einem Stand ist (done siehe #193)
 - Guidelines für Tests (before/after, user creation / sign in, gerade bei Merging)
   - User Creation und sign ins gehören in einen before block bei Tests
     - Ruby on rails ist D.R.Y. --> Don't repeat yourself
