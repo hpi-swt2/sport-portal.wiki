@@ -8,8 +8,10 @@
  - Rubocop
  - i18n in Tests
 
-**TOP 3: Migrations**
+**TOP 3: A cautious tale of overengineering**
 
-**TOP 4: Ressourcen für Bugfixing**
+**TOP 4: Migrations**
 
-**TOP 5: Estimated Time vs. Actual Time (für Tobi)**
+**TOP 5: Ressourcen für Bugfixing**
+
+**TOP 6: Estimated Time vs. Actual Time (für Tobi)**
