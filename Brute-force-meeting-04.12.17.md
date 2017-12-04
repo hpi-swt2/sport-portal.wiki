@@ -12,8 +12,10 @@
 
 **TOP 4: Migrations**
 
-**TOP 5: Ressourcen für Bugfixing**
+**TOP 5: Konzeptvorstellung PO
 
-**TOP 6: Estimated Time vs. Actual Time (für Tobi)**
+**TOP 6: Ressourcen für Bugfixing**
 
-**TOP 7: Feedback**
+**TOP 7: Estimated Time vs. Actual Time (für Tobi)**
+
+**TOP 8: Feedback**
