@@ -1,2 +1,6 @@
 ## Agenda
-tba
+
+ - Broken Master
+ - Factories & Tests
+ - Persistente Daten auf Master und/oder Dev
+ - Umgang mit auftretenden Bugs im Sprint
