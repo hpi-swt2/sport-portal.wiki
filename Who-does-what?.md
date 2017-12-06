@@ -1,6 +1,12 @@
 This is a short overview of the goals of each team for each sprint.
 If you miss your goals please add (continue in next sprint | (small|medium|large) changes).
 
+## Team Marcel (Bruteforce)
+## Team Jonas (divideByZero)
+## Team Pius (issue number 5)
+## Team Svitlana (kickerz)
+## Team Merlin (SWTeam)
+## Team Dmitri (Flexibus)
 
 # Sprint 1
 
@@ -50,15 +56,16 @@ We want to...
 * Erstellung von Ranglisten Events 
 * Unterstützung, dass Teams Events beitreten können
 
-## Team 
+## Team Svitlana (kickerz)
 
 * Enhancement of roles concept and team management
 * invitation to team
 * sending emails to team members 
 
+
 ## Team Merlin (SWTeam)
 
-## Team Dmitri ()
+## Team Dmitri (Flexibus)
 
 # Sprint 3
 
@@ -77,17 +84,22 @@ We want to...
    * enter how many points the winner needs
    * enter the winning rule
 
-## Team Jonas (divideByZero)
-
-## Team Merlin (SWTeam)
-
-## Team Dmitri ()
 
 # Sprint 4
 
 ## Team Bruteforce
 We want to...
 * build support for the danish system
+
+## Team Jonas (divideByZero)
+
+## Team Pius (issue number 5)
+
+## Team Svitlana (kickerz)
+
+## Team Merlin (SWTeam)
+
+## Team Dmitri (Flexibus)
 
 # TODOs
 This is a list of things we need to to in the following sprints, but its not determined yet which
