@@ -62,6 +62,7 @@ We want to...
 
 * design sign-in and sign-up pages
 * design footer
+* design of elements like text-box, buttons etc
 * admin user role
 
 
