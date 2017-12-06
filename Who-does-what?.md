@@ -66,4 +66,37 @@ team will be responsible for that
 * League / Tournament templates for popular sports
 * enhanced match/event statistics
 * permission management
+* Mein Profil und mein Account Mergen und Spieler Seite entfernen
+
+## TODO Marcel
+
+* Event page überarbeiten, Bild
+* Event erstellen Page überarbeiten
+* Ende und Dauer in Tagen überarbeiten -> Nur Startdatum eingeben
+* Veranstaltung erstellen aus Menu entfernen
+* Teams 10/17
+* Teilnemerliste für Events
+
+
+## TODO 
+
+Teams
+* sollen ein Logo/ Bild haben
+* Frage: haben Teams eine feste Größe?
+* Team Liste soll anzeigen wie viele Plätze belegt sind7/8
+* Sportart soll in Liste angezeigt werden
+* Teilnehmerliste soll auf Teampage angezeigt werden
+* Beitreten soll möglich sein
+
+
+## Future stuff
+
+Fragen:
+* Wie wird man über einen Event informiert, den einen Freund veranstaltet?
+  * Notifications für Freunde bei erstellen eines Events
+* 
+
+
+
+
 ***
