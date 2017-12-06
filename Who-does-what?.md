@@ -1,29 +1,35 @@
 This is a short overview of the goals of each team for each sprint.
 If you miss your goals please add (continue in next sprint | (small|medium|large) changes).
 
-| Team/Sprint | Team Marcel | Team Pius | Team Jonas | Team Merlin | Team Svitlana | Team Dmitrii |
-|------------|------------|------------|------------|------------|------------|------------|
-|  Sprint 1  |          | Deadline und Laufzeiten von Events, Eventsseiten sowie das beitreten in Teams durch Einzelspieler (ctd. next sprint) |          |          | Creation of teams, roles concept in team, management of teams         |          |
-|  Sprint 2  |          | Erstellung von Ranglisten Events und Unterstützung, dass Teams Events beitreten können |          |          | Enhancement of roles concept and team management, invitation to team, sending emails to team members         |          |
 
 # Sprint 1
 
-## Team Bruteforce
+## Team Marcel (Bruteforce)
 We want to...
 * build a create Event page where you can choose between League and Tournament
 * build a create League page where you can specify the attributes and create a new league (continue in next sprint | small changes )
 * build a basic playing schedule which calculates the matches between "mockup" teams in a round robin("jeder gegen jeden") (continue in next sprint | medium changes ) 
 
-## Team divideByZero
+## Team Jonas (divideByZero)
 We want to...
 * Build the team profile page (incl. Picture Upload)
 * Dropdown menu
 
-## Team Pius
+## Team Pius (issue number 5)
 
 * Deadline und Laufzeiten von Events
 * Eventsseiten 
 * beitreten in Teams durch Einzelspieler (ctd. next sprint)
+
+## Team Svitlana (kickerz)
+
+* Creation of teams
+* roles concept in team
+* management of teams
+
+## Team Merlin (SWTeam)
+
+## Team Dmitri ()
 
 # Sprint 2
 
@@ -44,6 +50,16 @@ We want to...
 * Erstellung von Ranglisten Events 
 * Unterstützung, dass Teams Events beitreten können
 
+## Team 
+
+* Enhancement of roles concept and team management
+* invitation to team
+* sending emails to team members 
+
+## Team Merlin (SWTeam)
+
+## Team Dmitri ()
+
 # Sprint 3
 
 ## Team Bruteforce
@@ -61,6 +77,11 @@ We want to...
    * enter how many points the winner needs
    * enter the winning rule
 
+## Team Jonas (divideByZero)
+
+## Team Merlin (SWTeam)
+
+## Team Dmitri ()
 
 # Sprint 4
 
