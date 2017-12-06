@@ -60,6 +60,11 @@ We want to...
 
 ## Team Dmitrii (Flexibus)
 
+* design sign-in and sign-up pages
+* design footer
+* admin user role
+
+
 # Sprint 3
 
 ## Team Bruteforce
