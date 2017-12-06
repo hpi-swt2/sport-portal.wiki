@@ -1,13 +1,6 @@
 This is a short overview of the goals of each team for each sprint.
 If you miss your goals please add (continue in next sprint | (small|medium|large) changes).
 
-## Team Marcel (Bruteforce)
-## Team Jonas (divideByZero)
-## Team Pius (issue number 5)
-## Team Svitlana (kickerz)
-## Team Merlin (SWTeam)
-## Team Dmitri (Flexibus)
-
 # Sprint 1
 
 ## Team Marcel (Bruteforce)
@@ -35,23 +28,23 @@ We want to...
 
 ## Team Merlin (SWTeam)
 
-## Team Dmitri ()
+## Team Dmitrii (Flexibus)
 
 # Sprint 2
 
-## Team Bruteforce
+## Team Marcel Bruteforce
 We want to...
 * refine the basic playing schedule from Sprint 1
 * calculate the playing schedule based on joined players, rather than "mockup" teams
 * build support for the double round-robin system
 
-## Team divideByZero
+## Team Jonas (divideByZero)
 We want to...
 * Suggestion of Appointments
 * E-Mail Notification for an Event
 * Enter values for a Game of five
 
-## Team Pius
+## Team Pius (issue number 5)
 
 * Erstellung von Ranglisten Events 
 * Unterstützung, dass Teams Events beitreten können
@@ -65,7 +58,7 @@ We want to...
 
 ## Team Merlin (SWTeam)
 
-## Team Dmitri (Flexibus)
+## Team Dmitrii (Flexibus)
 
 # Sprint 3
 
