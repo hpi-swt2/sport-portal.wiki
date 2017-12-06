@@ -19,6 +19,12 @@ We want to...
 * Build the team profile page (incl. Picture Upload)
 * Dropdown menu
 
+## Team Pius
+
+* Deadline und Laufzeiten von Events
+* Eventsseiten 
+* beitreten in Teams durch Einzelspieler (ctd. next sprint)
+
 # Sprint 2
 
 ## Team Bruteforce
@@ -32,6 +38,11 @@ We want to...
 * Suggestion of Appointments
 * E-Mail Notification for an Event
 * Enter values for a Game of five
+
+## Team Pius
+
+* Erstellung von Ranglisten Events 
+* Unterstützung, dass Teams Events beitreten können
 
 # Sprint 3
 
