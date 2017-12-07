@@ -1,5 +1,6 @@
 ## Agenda
 
+ - News from the POs
  - Broken Master
  - Factories & Tests
  - Persistente Daten auf Master und/oder Dev
