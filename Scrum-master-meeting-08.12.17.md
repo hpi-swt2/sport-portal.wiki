@@ -7,3 +7,4 @@
  - Persistente Daten auf Master und/oder Dev
  - Umgang mit auftretenden Bugs im Sprint
  - Coding Style in Tests (Rubocop/CodeClimate)
+ - Umgehen mit Refactorings
