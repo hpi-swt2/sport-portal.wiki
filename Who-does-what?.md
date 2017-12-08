@@ -111,7 +111,7 @@ team will be responsible for that
 * permission management
 * Mein Profil und mein Account Mergen und Spieler Seite entfernen
 
-## TODO Marcel
+## TODO Events
 
 * Event page überarbeiten, Bild
 * Event erstellen Page überarbeiten
