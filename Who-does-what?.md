@@ -83,6 +83,13 @@ We want to...
    * enter how many points the winner needs
    * enter the winning rule
 
+## Team Svitlana (kickerz)
+We want to ...
+* create table for event results (rankings)
+* count points for matches and translate them to results in the table
+* add logo to the team page
+* enhance team invitation process
+
 
 # Sprint 4
 
