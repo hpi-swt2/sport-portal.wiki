@@ -13,7 +13,7 @@
 - News from the POs
   - Dimitris Team konzentriert sich hauptsächlich auf Design.
     - Teams sollen dennoch Mockups ect. beachten
-  - POs hätten gerne ein einheitliches Schema für Labels wie für die Größen
+  - POs hätten gerne ein einheitliches Schema für Labels
     - Schema soll aus Typ und Wert bestehen also z.B. "Size: XL" anstelle von "XL"
     - Fabian fragt noch mal nach wen die POs da in der Verantwortung sehen
   - POs haben Labels für die Epics hinzugefügt
@@ -21,16 +21,16 @@
     - Nachfrage: stellt das nicht eine Redundanz zu der "Who does what"-page dar?
   - Einwand von POs betreffend der Bug Issues:
     - Es sollte nicht ein einzelner PO referenziert werden, damit die POs untereinander die Zuständigkeit für den kommenden Sprint festlegen können
-    - Der Einwand ist berechtigt, die SMs werden eine PO group auf Github anlegen und bitten darum, diese beim anlegen von Bug issues zu benutzen
+    - Der Einwand ist berechtigt, die SMs werden eine PO group auf Github anlegen und bitten darum, diese beim Anlegen von Bug issues zu benutzen
   - Nächste Woche vertritt SM Markus Brand die SMs bei dem Treffen mit den POs
 - Broken Master
   - Es fand sich keine schöne Lösung für das Problem innerhalb des Treffens
   - Cherry picking führt zu hohem Aufwand ohne das klar ist wer diesen Mehraufwand hätte
   - SM Moritz Manner fragt beim Teaching Team nach wie das Problem bisher gelöst wurde.
-- Factories & tests
+- Factories & Tests
   - Teams werden angehalten Factories in Tests (und ausschließlich in Tests) zu verwenden
 - Persistente Daten auf Master und/oder Dev
-  - Nach SM Jakob Edding existieren bereits sowas wie Default Nutzer in einer Seeddatei
+  - Nach SM Jakob Edding existieren bereits sowas wie Defaultnutzer in einer Seeddatei
     - er forscht noch mal nach, wo diese her kommen und wie man sie nutzen kann
   - SM Markus Brand forscht nach ob und wie sich Heroku konfigurieren lässt, damit die Tabellen nicht mehr automatisch gedroppt werden
 - Umgang mit Bugs im Sprint
@@ -48,11 +48,11 @@
   - Refactorings als eigene Issues führen zu Missverständnissen bezüglich User Stories und Tasks
   - sie stellen außerdem einen Mehraufwand dar, der bei keiner User story vermerkt ist
   - Refactorings sollen von nun an nicht mehr als eigene Issues existieren, eigene Branches dürfen situationsabhängig aber weiterhin verwendet werden
-  - Die Refactoring Tasks werden an eine einzelne User story angehängt und die anderen User stories referenziert
+  - Die Refactoring Tasks werden an eine einzelne User story angehängt und diese in den anderen User stories referenziert
 - Reviewqualität
   - Es fielen vermehrt Dinge wie Factories außerhalb von Tests und Config files von IDEs auf, sogar in gereviewtem code
   - Teams werden angehalten den Reviews mehr Aufmerksamkeit zu widmen.
-  - Entdeckt ein Team in anderem Code Auffälligkeiten sollte es rausfinden wer dafür verantwortlich ist und das seinem SM mitteilen. Dieser weißt dann das andere Teammitglied konstruktiv darauf hin. Das soll für etwas weniger emotioinal involvement sorgen.
+  - Entdeckt ein Team in anderem Code Auffälligkeiten sollte es rausfinden wer dafür verantwortlich ist und das seinem SM mitteilen. Dieser kann dann den oder die Verursacher konstruktiv darauf hin weisen. Das soll für etwas weniger emotioinal involvement sorgen.
 - Tasks in User stories
   - vereinzelt haben Devs keine Tasks angelegt
   - Konsens: wenn die Devs meinen, dass sie keine brauchen ist das vollkommen in Ordnung.
