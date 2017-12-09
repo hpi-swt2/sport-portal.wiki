@@ -1,5 +1,6 @@
 Index page for PO Meetings
 
 ## Meetings:
-[24.11.17](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-POs-24.-November)  
+[24.11.2017](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-POs-24.-November)  
+[08.12.2017](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-POs-8.-Dec)
 
