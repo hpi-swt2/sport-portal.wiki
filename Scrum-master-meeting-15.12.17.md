@@ -4,3 +4,4 @@
 - PO-Review Spalte im Waffle.io
 - Testbingo mit Single-Events/Team-Events
 - Master Branch Problematik
+- kürzere Pull-Requests zum steigern der Review-Qualität (Constantin)
