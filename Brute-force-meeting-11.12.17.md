@@ -1,6 +1,23 @@
 ### Agenda
 - TOP 1: Q&A SM-Meeting
+  - Betreffend CodeClimate:
+    - sollte vielleicht besser konfiguriert statt übersteuert werden
+    - Thema wird vom SM beim kommenden SM-Meeting angesprochen
+  - Factories außerhalb der Tests sind nicht gut
+    - machen zur Zeit den Schedule kaputt
 - TOP 2: Review
+  - #19 nicht abgenommen; Internationalisierung fehlt noch
+  - #35 eigentlich fertig und wurde auch vom PO begutachter, ist aber gerade kaputt durch die Factories
+    - nach Jascha bis Freitag funktionsfähig
+  - #93 fertig und abgenommen
+  - #128 nicht abgenommen; Änderungen vom PO gewünscht
+  - #141 nicht abgenommen; Änderungen vom PO gewünscht
+  - #145 zu groß; durch Refactoring eher XL als M
+  - Erinnerung: Bei abgeschlossenen Issues geschätze Größe und echte Größe darunter vermerken für Tobis research
 - TOP 3: Retro
+  - Kernproblem: mangelnde Kommunikation mit dem PO
+    - es werden zu viele Annahmen getroffen und die Meinung des POs viel zu spät eingeholt
+    - Resultat: der PO sieht am Ende des Sprints das Ergebnis zum ersten mal und kann erst dann gegensteuern wenn etwas nicht seinen Vorstellungen entspricht
 - TOP 4: Planning
 - TOP 5: Feedback
+
