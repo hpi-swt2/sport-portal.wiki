@@ -19,5 +19,6 @@
     - es werden zu viele Annahmen getroffen und die Meinung des POs viel zu spät eingeholt
     - Resultat: der PO sieht am Ende des Sprints das Ergebnis zum ersten mal und kann erst dann gegensteuern wenn etwas nicht seinen Vorstellungen entspricht
 - TOP 4: Planning
+  - Aufgenommen wurden 8 User stories, davon sind 6 aus dem vorherigen Sprint
 - TOP 5: Feedback
 
