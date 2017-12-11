@@ -16,7 +16,7 @@
  - Sollte teamintern vielleicht anders gehandhabt werden, aber sobald eine Migration auf Dev ankommt wird sie untouchable
  - beim nächsten SM meeting soll mal angefragt werden ob der Master und/oder der Dev so eingestellt werden, dass nicht bei jedem deploy die Daten fallen gelassen werden
 
-**TOP 5: Beispieldaten
+**TOP 5: Beispieldaten**
  - Nach Meinung der POs soll es dafür erst einmal eine User story geben.
  - PO Marcel Schmidberger spricht seine Kollegen noch mal darauf an.
 
