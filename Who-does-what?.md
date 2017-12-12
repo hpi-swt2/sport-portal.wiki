@@ -35,8 +35,8 @@ We want to...
 ## Team Marcel Bruteforce
 We want to...
 * refine the basic playing schedule from Sprint 1
-* calculate the playing schedule based on joined players, rather than "mockup" teams
-* build support for the double round-robin system
+* calculate the playing schedule based on joined players, rather than "mockup" teams(continue in next sprint | large changes )
+* build support for the double round-robin system (continue in next sprint | minimal changes )
 
 ## Team Jonas (divideByZero)
 We want to...
@@ -70,11 +70,9 @@ We want to...
 
 ## Team Bruteforce
 We want to...
-* implement life cycle states of an event (create event, let people join, start the matches, finish event=
-* improve event creation process, make it simple and 
-* build support for the swiss system
+* calculate the playing schedule based on joined players or teams (continued from last sprint)
 * redesign the playing schedule, so that each game-day is shown in a single page
-* build a playing schedule calculation that is based on joined Teams
+
 
 ## Team divideByZero
 We want to...
@@ -95,7 +93,7 @@ We want to ...
 
 ## Team Bruteforce
 We want to...
-* build support for the danish system
+* build support for the swiss and danish system
 
 ## Team Jonas (divideByZero)
 
