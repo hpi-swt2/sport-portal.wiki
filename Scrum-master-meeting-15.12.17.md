@@ -6,3 +6,4 @@
 - Master Branch Problematik
 - kürzere Pull-Requests zum steigern der Review-Qualität (Constantin)
 - Deployment von PRs
+- Single vs Double Quotes (Potti: "suggested: use single quotes unless interpolation or escaping is required [this is rubocop default]")
