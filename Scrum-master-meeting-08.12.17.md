@@ -43,7 +43,7 @@
 - Coding Styles in Tests
   - CodeClimate und Rubocop ignorieren Tests bisher
   - Bei Tests sollte mehr Fokus auf Lesbarkeit und nicht auf Modularität/Duplikationen/Sicherheitslücken gelegt werden
-  - SM Jakob Edding versucht Rubocop für Tests zu aktivieren
+  - SM Jakob Edding versucht Rubocop für Tests zu aktivieren (siehe PR #258)
 - Umgang mit Refactorings
   - Refactorings als eigene Issues führen zu Missverständnissen bezüglich User Stories und Tasks
   - sie stellen außerdem einen Mehraufwand dar, der bei keiner User story vermerkt ist
