@@ -5,3 +5,4 @@
 - Testbingo mit Single-Events/Team-Events
 - Master Branch Problematik
 - kürzere Pull-Requests zum steigern der Review-Qualität (Constantin)
+- Deployment von PRs
