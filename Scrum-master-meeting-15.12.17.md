@@ -1,6 +1,7 @@
 ## Agenda
 - SoSMs
 - Tales from the POs
+- Slack
 - Master Branch Problematik
 - PO-Review Spalte im Waffle.io
 - Testbingo mit Single-Events/Team-Events
