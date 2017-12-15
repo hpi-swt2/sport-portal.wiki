@@ -10,3 +10,56 @@
 - Konvention für Commit Nachrichten einhalten (Erstes Wort groß, Referenz zu Issues und PRs, weniger Merge-Commits)
 - Single vs Double Quotes (Potti: "suggested: use single quotes unless interpolation or escaping is required [this is rubocop default]")
 - Konfiguration von Code Climate (Frage nach Erfahrungen anderer Teams)
+
+## Beschlüsse & Zusammenfassung
+- Tales from the POs
+  - Prozess für das behandeln von Bugs im Sprint
+    - Dev findet bug
+    - Dev prüft ob er zu seiner User Story gehört, wenn ja wird er in diesem Rahmen behoben
+    - Dev fragt sein Team ob der Bug zu einer User story des Teams gehört. Wenn ja wird er im Rahmen dieser behoben
+    - Dev erstellt ein Issue für den Bug und postet den Link dazu in den PO Channel
+    - POs weisen den Bug einem Team zu, dass ihn dann für den nächsten Sprint schätzen und bearbeiten kann
+  - Broken master
+    - Mit viel Aufwand möglich, das Teaching team empfiehlt aber Einfachheit
+    - Vertreter der POs berät sich darüber noch mal mit seinen Kollegen
+  - Heute (15.12.17) findet die Zwischenpräsentation statt. Inhalt sind eine Roadmap und der aktuelle Stand
+- Slack
+  - Gefragt war ein allgemeines Stimmungsbild wie Slack von den Teams verwendet wird
+  - Teams von SM Constantin Lange und SM Markus Brand verwenden intern Telegram, für Teamübergreifendes Slack
+  - Restliche Teams nutzen Slack; Probleme mit langen Reaktionszeiten in #allgemein kommen wahrscheinlich eher davon, dass sich keiner angesprochen fühlt
+  - Einige Teams kommunizieren generell sehr wenig
+- Master Branch Problematik
+  - SMs sind sehr dafür es wie vom teaching team empfohlen sehr einfach zu halten
+- PO-Review Spalte im Waffle.io
+  - Halten die SMs für eine sehr gute Idee; sollte beibehalten und verwendet werden
+- Testbingo mit Single-Events/Team-Events
+  - Tests im create event controller basierten auf Zufall und schlugen mal fehlt und mal nicht.
+  - Teams werden (erneut) darum gebeten Zufälle in ihren Tests möglichst zu vermeiden, da sie zu schwer zu reproduzierenden Situationen führen
+- kürzere Pull-Requests zum steigern der Review-Qualität (Constantin)
+  - Problemstellung: Große User stories führen zu großen PRs
+    - Viele Leute müssen darüber schauen
+    - Reviews dauern lange
+    - Im allgemeinen sinkt die Aufmerksamkeit des Reviewers und damit die Reviewqualität
+  - Idee: mehrere kleine PRs, sodass die Änderungen Stück für Stück reviewt werden
+  - Alternative Idee: Task branches, die nach kleinen Reviews in dem feature branch landen und dann über einen großen PR auf den Dev kommen.
+  - Die Entscheidung dafür oder dagegen wird letztendlich den Teams überlassen; es ist aber Wert auf das Review zu legen
+- Deployment von PRs
+  - Idee: PRs automatisch auf Heroku deployen und nach merge zerstören lassen
+  - Besonders praktisch um POs ein unfertiges feature einfach für das testen zur Verfügung zu stellen
+  - SM Jakob Edding setzt sich mal hin und evaluiert den Aufwand, dass in Heroku aufzusetzen
+- Konvention für Commit Nachrichten einhalten (Erstes Wort groß, Referenz zu Issues und PRs, weniger Merge-Commits)
+  - Andersartigkeit von Merge- und Revert-Commits ist normal und gewollt
+  - Teams sollen erneut an die aufgestellten Guidelines für Commitnachrichten erinnert werden um weitere Commits wie "changes" zu vermeiden!
+- Single vs Double Quotes (Potti: "suggested: use single quotes unless interpolation or escaping is required [this is rubocop default]")
+  - Hohes Maß an dialektischer Granularität
+  - Ist den Entwicklern überlassen, innerhalb ihres Codes (bitte keine Correct-Wars...)
+- Bugs in Coveralls
+  - Ist bekannt
+  - Leere Commits führen zu einer erneuten Ausführung wenn nötig
+- Konfiguration von Code Climate
+  - Teams dokumentieren wenn es nötig ist die Entscheidungen von Code Climate zu übersteuern
+  - Sollten sich bestimmte Ausnahmen häufen sind die SMs offen für Änderungen an der CC-Konfiguration
+
+Das nächste SM-Treffen findet am 5ten Januar statt.
+Die SMs wünschen frohe Weihnachten und einen hazardfreien Übergang in's neue Jahr!
+- Konfiguration von Code Climate (Frage nach Erfahrungen anderer Teams)
