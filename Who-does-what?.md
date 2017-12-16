@@ -28,6 +28,11 @@ We want to...
 
 ## Team Merlin (SWTeam)
 
+* OpenID integration (#58 and #59)
+* unique email addresses #56
+* forgot password mechanism #55
+* a part of #57 - confirmation Emails (notification emails)
+
 ## Team Dmitrii (Flexibus)
 
 # Sprint 2
@@ -57,6 +62,10 @@ We want to...
 
 
 ## Team Merlin (SWTeam)
+
+* adjust the create Event page for Tournaments #104
+* begin implementing a schedule for tournaments #169
+* begin Tournament overview table #170
 
 ## Team Dmitrii (Flexibus)
 
@@ -88,6 +97,14 @@ We want to ...
 * add logo to the team page
 * enhance team invitation process
 
+## Team Merlin (SWTeam)
+
+We want to...
+* finish #169 and #170
+* adjust Event page (#244) and show winners on it #171
+* merge the 3 profile pages #245
+* work on email notifcations #57 
+* adjust password confirmation when changing account settings (#242 and #243) 
 
 # Sprint 4
 
