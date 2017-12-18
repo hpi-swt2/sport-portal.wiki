@@ -62,4 +62,3 @@
 
 Das nächste SM-Treffen findet am 5ten Januar statt.
 Die SMs wünschen frohe Weihnachten und einen hazardfreien Übergang in's neue Jahr!
-- Konfiguration von Code Climate (Frage nach Erfahrungen anderer Teams)
