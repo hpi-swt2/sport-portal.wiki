@@ -6,4 +6,4 @@ Index page for meetings of the team brute force
 [27.11.17](https://github.com/hpi-swt2/sport-portal/wiki/Brute-force-meeting-27.11.17)  
 [04.12.17](https://github.com/hpi-swt2/sport-portal/wiki/Brute-force-meeting-04.12.17)  
 [11.12.17](https://github.com/hpi-swt2/sport-portal/wiki/Brute-force-meeting-11.12.17)
-[18.12.17](https://github.com/hpi-swt2/sport-portal/wiki/Brute-force-meeting-18.12.17)
+[18.12.17](https://github.com/hpi-swt2/sport-portal/wiki/Brute-force-meeting-18.12.17)  
