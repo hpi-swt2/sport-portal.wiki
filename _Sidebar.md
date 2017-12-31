@@ -1,4 +1,4 @@
-## Organisation
+## Organisational
 [Non Functional Requirements](https://github.com/hpi-swt2/sport-portal/wiki/Non-Functional-Requirements)
 [Link Overview](https://github.com/hpi-swt2/sport-portal/wiki/Linkliste)
 ## Architecture
