@@ -1,8 +1,13 @@
+[Home](https://github.com/hpi-swt2/sport-portal/wiki)
 ## Organisational
 [Non Functional Requirements](https://github.com/hpi-swt2/sport-portal/wiki/Non-Functional-Requirements)  
+[Who does what](https://github.com/hpi-swt2/sport-portal/wiki/Who-does-what%3F)  
 [Link Overview](https://github.com/hpi-swt2/sport-portal/wiki/Linkliste)
 ## Architecture
 [Event Model](https://github.com/hpi-swt2/sport-portal/wiki/Das-Event-Model)
 ## Protocols
 [Scrum Master Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-of-Scrum-Masters)  
-[Product Owner Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-POs)
+[Product Owner Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-POs)  
+[Bruteforce Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-of-Team-Brute-Force)  
+[Flexibus Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Retrospective-Team-Flexibus)  
+[SWTeam Protocols](https://github.com/hpi-swt2/sport-portal/wiki/SWTeam-Meetings)
