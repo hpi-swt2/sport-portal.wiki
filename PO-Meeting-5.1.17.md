@@ -2,7 +2,7 @@
 
 ## Agenda
 
-* resume from the last customer meeting?
+* resume from the last customer meeting
 * What needs to be done to finish the project/ essential tasks?
 
 
