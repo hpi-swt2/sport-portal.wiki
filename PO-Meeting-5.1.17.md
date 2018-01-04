@@ -36,3 +36,10 @@
 * Whats the state of the admin role?
 * Whats the progress of the mobile version?
 * Whats with multiple organizers per event?
+* What happens when you delete an Event? (what if its runnig? inform Users? )
+* Dashboard
+* Search filters for event list
+* What about joining? (Queue, selection by organizer?)
+* Customer wanted game day to be "shiftable" to enshure all matches are played
+* how are participants informed about their matches?
+* How are courts booked?
