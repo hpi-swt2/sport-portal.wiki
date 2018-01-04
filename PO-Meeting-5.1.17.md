@@ -31,7 +31,7 @@
 * What about official and private leagues?
 * Whats the state of the date finding?
 * What happens with events after their completion?
-* What about event analytics?
+* What about event analytics? (KO Tree)
 * What about badges?
 * Whats the state of the admin role?
 * Whats the progress of the mobile version?
@@ -43,3 +43,14 @@
 * Customer wanted game day to be "shiftable" to enshure all matches are played
 * how are participants informed about their matches?
 * How are courts booked?
+* Process of entering game results: confirmation by organizer/ other player? or only the organizer enters them
+* calender integration ICAL?
+* date finder for teams? all members need to agree
+* Template events?
+* Rankkings - do all players start at zero when they join
+* Badges?
+* export of playingschedule as PDF
+* global portal statistics
+* history of all event participations for an player
+* 
+
