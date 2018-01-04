@@ -35,3 +35,4 @@
 * What about badges?
 * Whats the state of the admin role?
 * Whats the progress of the mobile version?
+* Whats with multiple organizers per event?
