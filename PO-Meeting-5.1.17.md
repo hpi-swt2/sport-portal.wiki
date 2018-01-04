@@ -34,3 +34,4 @@
 * What about event analytics?
 * What about badges?
 * Whats the state of the admin role?
+* Whats the progress of the mobile version?
