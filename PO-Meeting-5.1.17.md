@@ -4,10 +4,10 @@
 
 * recap from the last customer meeting
 * plan next sprint: What needs to be done to finish the project/ essential tasks?
+* presentation
 * customer meeting planning
 * Arian meeting planning
-* presentation 
-
+ 
 
 ## Customer meeting resume
 
@@ -27,29 +27,26 @@
   * organizer archives/finishes his event explicitly
   * winner is crowned
   * not editable any more
-  * 
+
 ## next sprint
 
 * Tile design for event list
   * events need a picture (lower priority) upload picture on event page not event creation process
-* event list filter 
+* event list filter
+* event list
+  * struture in join/running/finished
 
 ![image](https://user-images.githubusercontent.com/29160369/34611450-d86c1838-f225-11e7-96b9-98665207fa97.png)
 
 
-
-
-## TODOS
+## Other TODOS
 
 * Name for the plattform
-* event list
-  * struture in join/running/finished
-
 
 ## Other plans for next weeks
 
-* long customer walk through -> let them use our software
-* 
+* long customer walk through -> let them use and test the software
+* meeting with Arian 
 
 
 
