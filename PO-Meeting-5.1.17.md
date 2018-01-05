@@ -34,6 +34,7 @@
   * events need a picture (lower priority) upload picture on event page not event creation process
 * event list filter 
 
+![image](https://user-images.githubusercontent.com/29160369/34611450-d86c1838-f225-11e7-96b9-98665207fa97.png)
 
 
 
