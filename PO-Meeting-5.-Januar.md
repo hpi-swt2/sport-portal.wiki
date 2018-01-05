@@ -48,6 +48,9 @@
 * long customer walk through -> let them use and test the software
 * meeting with Arian 
 
+## Presentation
+
+![image](https://user-images.githubusercontent.com/29160369/34613439-1ed01a42-f22e-11e7-9f0e-64b9b1b42f2c.png)
 
 
 ## Questions
@@ -97,6 +100,8 @@
   - who is the target group
   - what should be included
   - discuss existing ideas
+- sprint planing
+- 
 
 ### Next customer meeting
 [see other page](https://github.com/hpi-swt2/sport-portal/wiki/Kundentreffen)
