@@ -16,6 +16,10 @@
   * admin
 * What will be added in the next sprint
 
+## Questions
+
+* Terminfindung - Terminfestlegung ok? Terminfindung wäre zu aufwendig.
+
 
 
 
