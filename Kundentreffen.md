@@ -1,11 +1,17 @@
 # Kundentreffen
+
+## Termin
+am Freitag?
+ca. 2h 
+möchte Arian dazu kommen?
+
 ## Agenda
 
-* Name
-* Walk through
+* Walk through / demo
   * anmelden/registrieren
   * Profil managen
   * event erstellen
+    * Leute einladen
   * team erstellen
   * event beitreten
   * event ablauf durchspielen
@@ -14,11 +20,24 @@
     * event ende
   * event finden in Liste / event teilen
   * admin
-* What will be added in the next sprint
+* Priorisierung der Features
+* Nächster Sprint
+* Fragen
+* Name
 
-## Questions
+## Priorisierung der Features
+
+live Post-Its bei der Demo anschreiben
+anschließend priorisieren.
+
+## Planung nächste Sprint
+
+![image](https://user-images.githubusercontent.com/29160369/34611450-d86c1838-f225-11e7-96b9-98665207fa97.png)
+
+## Fragen
 
 * Terminfindung - Terminfestlegung ok? Terminfindung wäre zu aufwendig.
+* Reservierungen - 
 
 
 
