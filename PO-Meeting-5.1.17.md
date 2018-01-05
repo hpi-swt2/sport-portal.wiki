@@ -92,3 +92,8 @@
 * global portal statistics
 * history of all event participations for an player
 
+### Questions for Arian
+- Final presentation
+  - who is the target group
+  - what should be included
+  - discuss existing ideas
