@@ -97,3 +97,6 @@
   - who is the target group
   - what should be included
   - discuss existing ideas
+
+### Next customer meeting
+[see other page](https://github.com/hpi-swt2/sport-portal/wiki/Kundentreffen)
