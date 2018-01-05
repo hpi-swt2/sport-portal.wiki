@@ -9,7 +9,10 @@
 ## Customer meeting resume
 
 * display existing events with tile like optic(event needs an image)
-* playing schedule should be easily printable  
+* playing schedule should be easily printable
+* print playing schedule
+  ** Use CSS to make a special layout for printing 
+
 
 
 ## TODOS
