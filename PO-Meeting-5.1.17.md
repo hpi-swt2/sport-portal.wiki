@@ -2,22 +2,39 @@
 
 ## Agenda
 
-* resume from the last customer meeting
-* What needs to be done to finish the project/ essential tasks?
+* recap from the last customer meeting
+* Plan next sprint: What needs to be done to finish the project/ essential tasks?
 
 
 ## Customer meeting resume
 
 * display existing events with tile like optic(event needs an image)
+* filter events on event list page (Sportart/ Einzel, Teamsport)
+* private events: not display in event list but in dashboard 
 * playing schedule should be easily printable
 * print playing schedule
-  ** Use CSS to make a special layout for printing 
+  * Use CSS to make a special layout for printing(no pdf export necessary)
+* calculation of playing schedule
+  * automatical calculate them after the playing schedule
+  * can be manually done by organizer as well
+* unified process for team and single player login
+* order/ structure fields in event creation better
+* no strict deadlines for entering match results
+* after the end an event should be archived 
+  * organizer archives/finishes his event explicitly
+  * winner is crowned
+  * not editable any more
+  * 
+
+
 
 
 
 ## TODOS
 
 * Name for the plattform
+* event list
+  * struture in join/running/finished
 
 
 ## Other plans for next weeks
