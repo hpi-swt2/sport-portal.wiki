@@ -3,7 +3,10 @@
 ## Agenda
 
 * recap from the last customer meeting
-* Plan next sprint: What needs to be done to finish the project/ essential tasks?
+* plan next sprint: What needs to be done to finish the project/ essential tasks?
+* customer meeting planning
+* Arian meeting planning
+* presentation 
 
 
 ## Customer meeting resume
@@ -25,6 +28,11 @@
   * winner is crowned
   * not editable any more
   * 
+## next sprint
+
+* Tile design for event list
+  * events need a picture (lower priority) upload picture on event page not event creation process
+* event list filter 
 
 
 
@@ -40,37 +48,49 @@
 ## Other plans for next weeks
 
 * long customer walk through -> let them use our software
+* 
 
 
 
 ## Questions
 
-* What to doe withe the match configuration?
+* What to do with the the match configuration?
   * customer wants them in the event creation form.
 * Whats the state of the Notification system?
+  * 
 * What about official and private leagues?
+  * wont make official leagues (ask customer)
 * Whats the state of the date finding?
+  *
 * What happens with events after their completion?
+  * organizer sets them finished
 * What about event analytics? (KO Tree)
+  * low proority
 * What about badges?
+  * no time
 * Whats the state of the admin role?
+  * admin needs to be able to edit all events
 * Whats the progress of the mobile version?
+  * looks good
 * Whats with multiple organizers per event?
-* What happens when you delete an Event? (what if its runnig? inform Users? )
+  * needs to be done
+* What happens when you delete an Event? (what if its running? inform Users? )
+  * send all participants an email
 * Dashboard
 * Search filters for event list
 * What about joining? (Queue, selection by organizer?)
+  * in working progr
 * Customer wanted game day to be "shiftable" to enshure all matches are played
+  * organizer can edit dates for game days (following gamedays will be adjusted) 
 * how are participants informed about their matches?
 * How are courts booked?
 * Process of entering game results: confirmation by organizer/ other player? or only the organizer enters them
-* calender integration ICAL?
-* date finder for teams? all members need to agree
+* calender export integration ICAL?
+* date finder for teams? 
+  * all members need to agree
 * Template events?
 * Rankkings - do all players start at zero when they join
-* Badges?
 * export of playingschedule as PDF
 * global portal statistics
 * history of all event participations for an player
-* 
 
