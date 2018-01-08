@@ -90,6 +90,14 @@ We want to...
    * enter how many points the winner needs
    * enter the winning rule
 
+## Team Pius (issue number 5)
+We want to ...
+* to support first-come-first-serve
+* make the creation of ranking lists possible
+* make it possible to join an event as a team
+* introduce a minimum and maximum number of players for a team event
+* delete all synonyms of the term "Event"
+
 ## Team Svitlana (kickerz)
 We want to ...
 * create table for event results (rankings)
