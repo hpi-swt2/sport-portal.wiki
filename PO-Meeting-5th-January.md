@@ -42,6 +42,14 @@
 ## Other TODOS
 
 * Name for the plattform
+* OpenID as primary login 
+* Profile Image should load immeadiatly after upload 
+* Generic ontact information field rather than just telegram
+* after changing your profile and saving it you enter a useless user information page with only the name
+* change password is unintuitive (name password to new password)
+* join button for organizer seems to bee missing in leagues
+* make icons for actions (show, edit, delete)
+
 
 ## Other plans for next weeks
 
