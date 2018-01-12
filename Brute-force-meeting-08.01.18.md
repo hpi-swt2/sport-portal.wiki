@@ -3,7 +3,7 @@
 **TOP 1: "Daily" Scrum**
 
 **TOP 2: Cucumber**
-- Beispiel von SWTeam
+- Beispiel von SWTeam liegt im Slack Channel #teambruteforce
 - Es werden noch Akzeptanztests vom PO benötigt
   - Marcel will diese Woche erste schreiben
   - Ausgewählt wurden die User stories betreffend round robin und playing schedule mit gejointen Spielern
