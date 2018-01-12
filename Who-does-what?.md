@@ -89,6 +89,10 @@ We want to...
    * enter the winning mode
    * enter how many points the winner needs
    * enter the winning rule
+* email notification for my next match
+* automatic point calculation
+* appointment calculation
+* confirm results 
 
 ## Team Pius (issue number 5)
 We want to ...
@@ -100,10 +104,13 @@ We want to ...
 
 ## Team Svitlana (kickerz)
 We want to ...
-* create table for event results (rankings)
+* create table for event results (rankings)(updates automaticalls)
 * count points for matches and translate them to results in the table
-* add logo to the team page
-* enhance team invitation process
+* add logo to the team page (c)
+* filter team page for teams I joined
+* remove player page
+* spike for sending emails ()
+* mail client for teampage
 
 ## Team Merlin (SWTeam)
 
@@ -114,11 +121,21 @@ We want to...
 * work on email notifcations #57 
 * adjust password confirmation when changing account settings (#242 and #243) 
 
+## Flexibus
+
+* Design Header, Footer
+* Design Landing Page
+* Design of signup and signin
+
+
 # Sprint 4
+
+Bug fixes
 
 ## Team Bruteforce
 We want to...
-* build support for the swiss and danish system
+* build support for the swiss system
+* calculate playing schedule after joining deadline
 
 ## Team Jonas (divideByZero)
 
