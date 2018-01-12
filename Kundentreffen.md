@@ -38,6 +38,14 @@ anschließend priorisieren.
 
 * Terminfindung - Terminfestlegung ok? Terminfindung wäre zu aufwendig.
 * Reservierungen - 
+* Dashboard
+* Eventseite
+* Prototyp Event Kachel - welche Informationen sind gewünscht?
+* Design Entscheidung event Ende als Prediction
+* Mail account Confirmation?
+* Notifications wann? In welchen Fällen sollen user benachrichtigt werden?
+* Event löschen, soll man matches löschen können?
+
 
 
 
