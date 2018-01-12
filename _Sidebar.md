@@ -3,7 +3,7 @@
 [Non Functional Requirements](https://github.com/hpi-swt2/sport-portal/wiki/Non-Functional-Requirements)  
 [Who does what](https://github.com/hpi-swt2/sport-portal/wiki/Who-does-what%3F)  
 [Link Overview](https://github.com/hpi-swt2/sport-portal/wiki/Linkliste)  
-[Bug Reporting](https://github.com/hpi-swt2/sport-portal/wiki/Bug-reporting)
+[Bug Reporting](https://github.com/hpi-swt2/sport-portal/wiki/Bug-reporting)  
 [Cheatsheet](https://github.com/hpi-swt2/sport-portal/wiki/Cheatsheet)
 ## Architecture
 [Event Model](https://github.com/hpi-swt2/sport-portal/wiki/Das-Event-Model)
