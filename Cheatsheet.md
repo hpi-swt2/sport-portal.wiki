@@ -1,2 +1,2 @@
 .
-Hall, das ist toll
+Hallo, das ist toll
