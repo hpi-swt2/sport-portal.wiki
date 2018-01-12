@@ -49,6 +49,19 @@
 * change password is unintuitive (name password to new password)
 * join button for organizer seems to bee missing in leagues
 * make icons for actions (show, edit, delete)
+* create impressum
+* add player who signed up with OpenID to tea: mail requires uni-potsdam.de (unintuitive)
+* teams: add player is unintuitive
+* event details should be displayed nicer (kachel style?)
+* player names rather than mail adresses should be displayed in playing schedule
+* after editing a match we should come back to the playing schedule
+* mail confirmation for new accounts?
+* why is every singel user added to the teamlist after joining an event?
+* when checking the all events checkbox an error occures
+
+
+
+
 
 
 ## Other plans for next weeks
