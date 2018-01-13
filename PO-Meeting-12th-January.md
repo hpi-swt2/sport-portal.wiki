@@ -27,7 +27,7 @@ The assignment is as follows:
 | Matches | Merlin | todo |
 | League | Svitlana |[League testing](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Leagues) |
 | [Tournament](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) | Pius | [Docs](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) |
-| Rankinglist | Jonas | todo |
+| Rankinglist | Jonas | [Testing of Rankings](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Rankinglists) |
 
 
 
