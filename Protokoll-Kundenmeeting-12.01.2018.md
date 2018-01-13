@@ -47,11 +47,12 @@ Hier ist Joinen noch nicht möglich, an dem Problem wird aber gerade gearbeitet.
 
 #### Matches
 * Wenn beide Player Ergebnis bestätigen, dann ist das letztendlich
-* Andere Teilnehmer darf man nicht ändern können, als Teilnehmer darf man nicht in Spielen von anderen Einstellungen (Ort, Zeit, Teilnehmer) ändern dürfen. So war es möglich sich selbst ins Finale ein zu schreiben.
+* Andere Teilnehmer darf man nicht ändern können, als Teilnehmer darf man nicht in Spielen von anderen Einstellungen (Ort, Zeit, Teilnehmer, Ergebnisse) ändern dürfen. So war es möglich sich selbst ins Finale ein zu schreiben.
 * Organisator soll weiterhin alles ändern dürfen
-* Von Match kann man nicht mehr zurück zum Spielplan
+* Von Match kann man aktuell nicht mehr zurück zum Spielplan, dies muss behoben werden.
 * Matches sind noch z.t auf Englisch, die wird überarbeitet
 * Das Ergebnis statt der Punkte sollen im Spielplan eingegeben werden. Die Punkte werden automatisch berechnet.
+
 
 #### Terminfindung
 * Es ist möglich einen Termin für ein Match einzugeben. Der Gegner soll dann per E-Mail informiert werden. 
