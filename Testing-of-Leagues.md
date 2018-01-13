@@ -37,8 +37,11 @@ Create an event without giving a participation art. It works. Then change it to 
 #### Joining as a single player isn't consistent
 I created some events, where I was obviously an event organizer. First I could join my events, but after some editions, I had no possibility to join my teams (received an error). Still I could join other events, that I didn't organize. Weird.
 Then I discovered why and it is even weirder. When the number of teams or players is not given, nobody can join an event. BUT number of players is not a mandatory field in the creation form. Why?
-#### Number of players/teams
-As described, the number of teams doesn't work correctly. If you put there 0, you still can join event. If you put there nothing, you can't.
+#### Number of players/teams: bug 1
+As described, the number of teams doesn't work correctly. If you put there 0, you still can join event. If you put there nothing, you can't. 
+#### Number of players: bug 2
+If you put 2 in the number of players, you still can join an event even when you third player. But you are not shown in the event info("Uebersicht") or playing schedule.
+
 #### Joining as a team has not been possible by the testing.
 
 ### 4. Finish/delete league
@@ -51,8 +54,11 @@ When end deadline is reached, you still can change everything.
 Leaving league is possible even after registration and start deadline. Basically, you can leave anytime :)
 
 ### 6. Playing schedule and event info
-#### No playing schedule
+#### No playing schedule for swiss system
 I joined an event with two different users. The schedule wasn't calculated. I tried to change players number to 2, reschedule deadlines. No effect.
+
+#### Event info is weird
+I joined my event with two players. In the event info you can both of us with labels "Gewinner 35" and "Gewinner 36". What does it mean? Besides, you see mail addresses of players instead of actual names (participation art - single player). 
 
 ### 7. Event winner
 
