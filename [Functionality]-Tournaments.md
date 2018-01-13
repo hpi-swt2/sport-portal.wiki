@@ -17,7 +17,8 @@ Every test, if possible, if performed as follows:
 
 ### Results/Issues
 #### Creating
-There seem to be no issues when creating tournaments, except that there are still no options for matches.
+* I can set a deadline that is in the past
+* I can still edit the event after the deadline has past
 
 #### Joining
 * When joining an event as an admin, I can join the team multiple times – so that the admin is also listed as an participant multiple times.
@@ -29,7 +30,7 @@ There seem to be no issues when creating tournaments, except that there are stil
 * The overview is **not** viewable if there is only **one** participant
 
 #### Planning a game
-
+There is no special functionality to plan a game.
 
 #### Reservation
 This function is not supported yet.
@@ -38,5 +39,7 @@ This function is not supported yet.
 * When entering the result of a game, I can view the match and change the teams who have played against each other and the score.
 * It is not clear what the difference between *Score* and *Points* is (where points can be directly edited in the schedule and influences the next game day)
 * As the opponent I could **not** verify the result
+* Since results can be entered before the deadline has ended, a user can leave the event after results for the user have been added –> this leads to an error of the overview page
+* It is also possible to leave the event after the deadline has passed –> the same errors can occur
 
 #### Evaluation
