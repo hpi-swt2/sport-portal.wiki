@@ -1,4 +1,4 @@
-Here you will find the results of league testing.
+Here you will find the results of league testing. Modelled workflows are attached to the Links section.
 
 ## Open questions
 * Make "Sportart" as a dropdown in creation form? Otherwise, you can put there whatever you want
@@ -27,4 +27,8 @@ If you put registration, start and end date in the right order in the past, it s
 
 ### 2. Edit event data 
 
-#### Trying to edit event's data after registration deadline is possible. Same for start and end date. Not good :(
+#### Deadline validation by editing
+Trying to edit event's data after registration deadline is possible. Same for start and end date. Not good :(
+
+## Links
+[Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
