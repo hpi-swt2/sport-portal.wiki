@@ -17,19 +17,26 @@ Every test, if possible, if performed as follows:
 
 ### Results/Issues
 #### Creating
+There seem to be no issues when creating tournaments, except that there are still no options for matches.
 
 #### Joining
 * When joining an event as an admin, I can join the team multiple times – so that the admin is also listed as an participant multiple times.
 * The admin can join a team tournament as a single-player
+* Joining with a team is still not possible
 
 #### Schedule
-* It is not possible to view the schedule (*Spielplan*) with any role
+* If there are less than two participants it is not possible to view the schedule (*Spielplan*) with any role
+* The overview is **not** viewable if there is only **one** participant
 
 #### Planning a game
+
 
 #### Reservation
 This function is not supported yet.
 
 #### Results
+* When entering the result of a game, I can view the match and change the teams who have played against each other and the score.
+* It is not clear what the difference between *Score* and *Points* is (where points can be directly edited in the schedule and influences the next game day)
+* As the opponent I could **not** verify the result
 
 #### Evaluation
