@@ -5,6 +5,7 @@ Here you will find the results of league testing.
 * Not registered user can open event description and event list. Ok?
 * What does the checkbox 'Alle Events anzeigen' mean? By checking an option you receive a list of events without start and end dates. Why?
 * Why is "Spieltagdauer" mandatory field in league creation form?
+* You can't see an event on the event list after registration deadline. How should I then see running events?
 
 ## Bugs
 
@@ -18,3 +19,12 @@ Create event without giving participation art explicitly (single player or team)
 #### Checkbox _Show all events_ doesn`t work correctly
 Sign in on the platform. Go to _Events_ page. Choose "Show all events" results in error page. When user is signed off, the checkbox works and shows funny events without dates.
 
+#### Registration deadline is not validated
+Try to create an event with invalid registration deadline in the past. The event is successfully created but you can't find it on the event list. 
+
+#### All deadlines are in the past -> event is still successful
+If you put registration, start and end date in the right order in the past, it still works without giving an error.
+
+### 2. Edit event data 
+
+#### Trying to edit event's data after registration deadline is possible. Same for start and end date. Not good :(
