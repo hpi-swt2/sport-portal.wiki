@@ -1,1 +1,11 @@
-***In Progress***
+One of the many functions of this systems is *tournaments*. [Wikipedia](https://en.wikipedia.org/wiki/Tournament) describes them as follows:
+
+> A tournament is a competition involving a relatively large number of competitors, all participating in a sport or game. More specifically, the term may be used in either of two overlapping senses:
+>
+> 1. One or more competitions held at a single venue and concentrated into a relatively short time interval.
+> 2. A competition involving a number of matches, each involving a subset of the competitors, with the overall tournament winner determined based on the combined results of these individual matches. These are common in those sports and games where each match must involve a small number of competitors: often precisely two, as in most team sports, racket sports and combat sports, many card games and board games, and many forms of competitive debating. Such tournaments allow large numbers to compete against each other in spite of the restriction on numbers in a single match.
+
+In our system tournaments are an event type. This means there are events of the type tournaments which have tournament specific options and a specific process.
+
+## Testing
+This section describes the result of a test testing the tournaments functionality on the 13. January 2018.
