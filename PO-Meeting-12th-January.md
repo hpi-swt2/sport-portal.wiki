@@ -9,7 +9,7 @@ The protocol of the customer meeting from the 12.1.18 can be found [here](https:
 
 ## Collection of important processes
 
-The following processes should be supportet:
+The following processes should be supported:
 
 ![image](https://user-images.githubusercontent.com/29160369/34904977-4fd3aa50-f850-11e7-87a7-edc5c0376065.png)
 
