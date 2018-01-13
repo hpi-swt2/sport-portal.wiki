@@ -1,0 +1,1 @@
+Here all the major functionalities of the Sportify platform should be documented.
