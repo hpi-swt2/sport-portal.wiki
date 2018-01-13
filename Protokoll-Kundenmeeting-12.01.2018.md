@@ -22,10 +22,10 @@ Im folgenden werden gezeigte Prozesse und dabei aufgetretene Probleme oder gewü
 
 #### Event erstellen
 * Die Felder beim Erstellen des Events sollen besser gruppiert werden(wurde beim letzen Meeting festgelegt).
-* Liga, Turnier und Rangliste werden auf "Neu" Event Seite beschreiben werden
+* Auf der "Neuer Event" Seite (events/new) sollen die Eventarten Liga, Turnier und Rangliste kurz erklärt werden
 * Die Konfiguration des Event Endes soll überarbeitet werden, das Enddatum ist nicht unbedingt nötig
 * Nur umgesetzte Spielsystem im sollen Dropdown anzeigt werden
-* Im Datepicker soll der aktuelle Tag gehighlightet werden
+* Im Datepicker soll der aktuelle Tag highlightet sein
 * Anmeldefrist darf nicht in Vergangenheit möglich sein
 * Spieltage != Tage : an einem Tag sollen mehrere Spieltage möglich sein
 
