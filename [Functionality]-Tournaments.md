@@ -28,6 +28,7 @@ Every test, if possible, if performed as follows:
 #### Schedule
 * If there are less than two participants it is not possible to view the schedule (*Spielplan*) with any role
 * The overview is **not** viewable if there is only **one** participant
+* The schedule has to be calculated before the overview is visible –> meaning after every change to the event (joining, leaving, changing options) the schedule needs to be opened before I can open the overview without an error
 
 #### Planning a game
 There is no special functionality to plan a game.
@@ -41,5 +42,7 @@ This function is not supported yet.
 * As the opponent I could **not** verify the result
 * Since results can be entered before the deadline has ended, a user can leave the event after results for the user have been added –> this leads to an error of the overview page
 * It is also possible to leave the event after the deadline has passed –> the same errors can occur
+* I can edit the results of matches I did not participated in
 
 #### Evaluation
+Right now only the first and second place are visible after all results have been entered
