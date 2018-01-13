@@ -6,6 +6,7 @@ Here you will find the results of league testing. Modelled workflows are attache
 * What does the checkbox 'Alle Events anzeigen' mean? By checking an option you receive a list of events without start and end dates. Why?
 * Why is "Spieltagdauer" mandatory field in league creation form?
 * You can't see an event on the event list after registration deadline. How should I then see running events?
+* Why is number of teams/players not mandatory? You can create event without it but you can't join it.
 
 ## Bugs
 
@@ -31,7 +32,20 @@ Trying to edit event's data after registration deadline is possible. Same for st
 Create an event for single player and join it. Then change participation art to the team. You as a single participant is transformed into a team with your mail as a name (the previous name consisted of name and surname).
 #### Participation art: second bug
 Create an event without giving a participation art. It works. Then change it to anything and save. It works too. Then try to change it again to none. Results in an error _Teilnahmeform muss ausgefüllt werden_. Why don't I have this error in event creation?
- 
+
+### 3. Join league
+#### Joining as a single player isn't consistent
+I created some events, where I was obviously an event organizer. First I could join my events, but after some editions, I had no possibility to join my teams (received an error). Still I could join other events, that I didn't organize. Weird.
+Then I discovered why and it is even weirder. When the number of teams or players is not given, nobody can join an event. BUT number of players is not a mandatory field in the creation form. Why?
+#### Number of players/teams
+As described, the number of teams doesn't work correctly. If you put there 0, you still can join event. If you put there nothing, you can't.
+#### Joining as a team has not been possible by the testing.
+
+### 4. Finish/delete league
+#### Delete is buggy
+You can always delete an event (when anybody is registered, when registration is over etc.). No validation at all.
+#### No possibility to finish event
+When end deadline is reached, you still can change everything. 
 
 ## Links
 [Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
