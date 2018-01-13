@@ -34,7 +34,7 @@ When I do this I can still join the team but get an error when doing so
 
 
 ### 2. Edit event data 
-
+same errors like on creating event
 
 
 ### 3. Join Rankinglist/Event
@@ -46,21 +46,17 @@ When doing this with another account it gives a error message
 #### Joining as a team is not possible
 
 
-### 4. Finish/delete league
-#### Delete is buggy
-You can always delete an event (when anybody is registered, when registration is over etc.). No validation at all.
-#### No possibility to finish event
-When end deadline is reached, you still can change everything. 
+### 4. Finish/delete rankinglist
 
-### 5. Leave league
-Leaving league is possible even after registration and start deadline. Basically, you can leave anytime :)
+### 5. Leave Rankinglist
 
 ### 6. Playing schedule and event info (PS and EI).
 #### No playing schedule due to an error
 
 
 ### 7. Event winner
-**Not testable by now**
+#### When joining with teams and getting the overview of the places the positions are wrong
+When joining with the first team the "Platzierung " says "Gewinner 49". When joining with the second team the "Platzierung" says "Gewinner 50"
 
 ## Links
 [Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
