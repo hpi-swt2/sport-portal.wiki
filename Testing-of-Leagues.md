@@ -63,6 +63,7 @@ I joined my event with two players. In the event info you can both of us with la
 I had an event for two single players and three players joined. PS and EI showed two first players. Then I changed the number of players to three. PS and EI remained unchanged. 
 
 ### 7. Event winner
+**Not testable by now**
 
 ## Links
 [Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
