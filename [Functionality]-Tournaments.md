@@ -15,17 +15,21 @@ Every test, if possible, if performed as follows:
 2. The environment is changed to check if this influences the result (e.g. joining and event and then changing username)
 3. This is repeated with four roles: **organiser of the event**, **logged-out user**, **logged-in user** and the **admin**
 
-### Creating
+### Results/Issues
+#### Creating
 
-### Joining
+#### Joining
+* When joining an event as an admin, I can join the team multiple times – so that the admin is also listed as an participant multiple times.
+* The admin can join a team tournament as a single-player
 
-### Schedule
+#### Schedule
+* It is not possible to view the schedule (*Spielplan*) with any role
 
-### Planning a game
+#### Planning a game
 
-### Reservation
+#### Reservation
 This function is not supported yet.
 
-### Results
+#### Results
 
-### Evaluation
+#### Evaluation
