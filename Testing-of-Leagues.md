@@ -7,6 +7,8 @@ Testing was performed on 13th January on dev. Here you will find the results. Mo
 * Why is "Spieltagdauer" mandatory field in league creation form?
 * You can't see an event on the event list after registration deadline. How should I then see running events?
 * Why is the number of teams/players not mandatory? You can create an event without it but you can't join it.
+* The user doesn't know who the organiser of an event is. Why not? What if I want to contact this person with some questions?
+* No link from "Spielplan"or "Übersicht" to the event = inconvenient 
 
 ## Bugs
 
@@ -39,7 +41,7 @@ I created some events, where I was obviously an event organizer. First I could j
 Then I discovered why and it is even weirder. When the number of teams or players is not given, nobody can join an event. BUT number of players is not a mandatory field in the creation form. Why?
 #### Number of players/teams: bug 1
 As described, the number of teams doesn't work correctly. If you put there 0, you still can join event. If you put there nothing, you can't. 
-#### Number of players: bug 2
+#### Number of players/teams: bug 2
 If you put 2 in the number of players, you still can join an event even when you third player. But you are not shown in the event info("Uebersicht") or playing schedule.
 
 #### Joining as a team has not been possible by the testing.
@@ -53,12 +55,12 @@ When end deadline is reached, you still can change everything.
 ### 5. Leave league
 Leaving league is possible even after registration and start deadline. Basically, you can leave anytime :)
 
-### 6. Playing schedule and event info
+### 6. Playing schedule and event info (PS and EI).
 #### No playing schedule for swiss system
-I joined an event with two different users. The schedule wasn't calculated. I tried to change players number to 2, reschedule deadlines. No effect.
-
 #### Event info is weird
 I joined my event with two players. In the event info you can both of us with labels "Gewinner 35" and "Gewinner 36". What does it mean? Besides, you see mail addresses of players instead of actual names (participation art - single player). 
+#### Editing events doesn't influence PS and EI
+I had an event for two single players and three players joined. PS and EI showed two first players. Then I changed the number of players to three. PS and EI remained unchanged. 
 
 ### 7. Event winner
 
