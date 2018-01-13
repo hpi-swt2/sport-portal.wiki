@@ -40,8 +40,9 @@ For example as tester of _team_ you need to test the process of joining an event
 ### Documentation
 
 Your testing needs to be documented in such a form that problems become clear and are easily reproducable for someone else.
-As documentation there should be a wiki page for each epic. The page should contain all the testet processes, so someone else can check easily whether something is missing. The Wikipages should be linked here
+As documentation there should be a wiki page for each epic. The page should contain all the testet processes, so someone else can check easily whether something is missing. The Wikipages should be linked [here](https://github.com/hpi-swt2/sport-portal/wiki/Sportify-functionality)
 
 The processes itself should be documented in a process diagram. (Example will follow soon)
 
-All Diagrams should be build using (draw.io)[draw.io] and the documents should be saved in this (GDrive Folder)[https://drive.google.com/file/d/1CMqbrCAJ7Yb4QXeTuEezlQdhW2-TTJaF/view?usp=sharing]. For each epic there should be a separate folder and the diagrams should be named like this: **epic_descriptiveName** example: _team_teamErstellen_
+All Diagrams should be build using (draw.io)[draw.io] and the documents should be saved in this [GDrive Folder](https://drive.google.com/file/d/1CMqbrCAJ7Yb4QXeTuEezlQdhW2-TTJaF/view?usp=sharing). For each epic there should be a separate folder and the diagrams should be named like this: **epic_descriptiveName** example: _team_teamErstellen_
+This should be done as soon as possible and we plan to asses the discovered issues in the meeting on sunday.
