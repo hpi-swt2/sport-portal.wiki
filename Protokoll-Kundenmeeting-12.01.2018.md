@@ -14,7 +14,7 @@ Im folgenden werden gezeigte Prozesse und dabei aufgetretene Probleme oder gewü
 * Die E-Mail Adresse muss bei der Registrierung (ohne OpenID) verifiziert werden.
 
 #### Profil managen
-_Mein Account_ und _Mein Profil_ Seiten sollen zusammengelegt werden. 
+* _Mein Account_ und _Mein Profil_ Seiten sollen zusammengelegt werden. 
 * Die Profilseite soll alle Informationen über den User anzeigen(inklusive des Profilbilds). 
 * Die Profilseite ist sichtbar und aufrufbar für andere User(z.B. durch Klicken auf den Namen im Spielplan eines Events). 
 * Es soll auf der Profilseite ein Feld für allgemeine Kontakte geben. 
