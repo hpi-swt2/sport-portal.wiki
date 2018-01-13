@@ -8,4 +8,24 @@ One of the many functions of this systems is *tournaments*. [Wikipedia](https://
 In our system tournaments are an event type. This means there are events of the type tournaments which have tournament specific options and a specific process.
 
 ## Testing
-This section describes the result of a test testing the tournaments functionality on the 13. January 2018.
+This section describes the result of a test testing the tournaments functionality on the 13. January 2018. The test is oriented around the basic event process given by the customer.
+
+Every test, if possible, if performed as follows:
+1. The basic process is done (e.g. create event)
+2. The environment is changed to check if this influences the result (e.g. joining and event and then changing username)
+3. This is repeated with four roles: **organiser of the event**, **logged-out user**, **logged-in user** and the **admin**
+
+### Creating
+
+### Joining
+
+### Schedule
+
+### Planning a game
+
+### Reservation
+This function is not supported yet.
+
+### Results
+
+### Evaluation
