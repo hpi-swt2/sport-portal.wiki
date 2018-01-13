@@ -3,16 +3,6 @@ Testing was performed on 13th January on dev. Here you will find the results. Mo
 ## Open questions
 *Is it sensible to have Rankinglists with 0 teams?
 
--------------
-* Make "Sportart" as a dropdown in creation form? Otherwise, you can put there whatever you want
-* Not registered user can open event description and event list. Ok?
-* What does the checkbox 'Alle Events anzeigen' mean? By checking an option you receive a list of events without start and end dates. Why?
-* Why is "Spieltagdauer" mandatory field in league creation form?
-* You can't see an event on the event list after registration deadline. How should I then see running events?
-* Why is the number of teams/players not mandatory? You can create an event without it but you can't join it.
-* The user doesn't know who the organiser of an event is. Why not? What if I want to contact this person with some questions?
-* No link from "Spielplan"or "Übersicht" to the event = inconvenient 
-
 ## Bugs
 
 ### 1. Create Rankinglist
