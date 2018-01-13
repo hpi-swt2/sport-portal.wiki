@@ -1,4 +1,4 @@
-Here you will find the results of league testing. Modelled workflows are attached to the Links section.
+Testing was performed on 13th January on dev. Here you will find the results. Modelled workflows are attached to the Links section.
 
 ## Open questions
 * Make "Sportart" as a dropdown in creation form? Otherwise, you can put there whatever you want
@@ -6,7 +6,7 @@ Here you will find the results of league testing. Modelled workflows are attache
 * What does the checkbox 'Alle Events anzeigen' mean? By checking an option you receive a list of events without start and end dates. Why?
 * Why is "Spieltagdauer" mandatory field in league creation form?
 * You can't see an event on the event list after registration deadline. How should I then see running events?
-* Why is number of teams/players not mandatory? You can create event without it but you can't join it.
+* Why is the number of teams/players not mandatory? You can create an event without it but you can't join it.
 
 ## Bugs
 
