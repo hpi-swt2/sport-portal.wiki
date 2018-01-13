@@ -44,5 +44,5 @@ As documentation there should be a wiki page for each epic. The page should cont
 
 The processes itself should be documented in a process diagram. (Example will follow soon)
 
-All Diagrams should be build using [draw.io](https://www.draw.io/) and the documents should be saved in this [GDrive Folder](https://drive.google.com/file/d/1CMqbrCAJ7Yb4QXeTuEezlQdhW2-TTJaF/view?usp=sharing). For each epic there should be a separate folder and the diagrams should be named like this: **epic_descriptiveName** example: _team_teamErstellen_
+All Diagrams should be build using [draw.io](https://www.draw.io/) and the documents should be saved in this [GDrive Folder](https://drive.google.com/drive/folders/1rAFmOwCR_G5l0bv7owSfaCxbI5t4xOaJ). For each epic there should be a separate folder and the diagrams should be named like this: **epic_descriptiveName** example: _team_teamErstellen_
 This should be done as soon as possible and we plan to asses the discovered issues in the meeting on sunday.
