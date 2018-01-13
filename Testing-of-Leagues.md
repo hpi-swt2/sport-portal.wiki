@@ -18,7 +18,7 @@ Testing was performed on 13th January on dev. Here you will find the results. Mo
 Create event without giving participation art explicitly (single player or team). When you open the created event, you see single player chosen by default. But if you try to join event as single player, you receive an error. Registration deadline is valid, the role of user - event organizer. 
 
 #### Checkbox _Show all events_ doesn`t work correctly
-Sign in on the platform. Go to _Events_ page. Choose "Show all events" results in error page. When user is signed off, the checkbox works and shows funny events without dates.
+Sign in on the platform. Go to _Events_ page. Choosing "Show all events" results in error page. When user is signed off, the checkbox works and shows funny events without dates.
 
 #### Registration deadline is not validated
 Try to create an event with invalid registration deadline in the past. The event is successfully created but you can't find it on the event list. 
@@ -38,11 +38,11 @@ Create an event without giving a participation art. It works. Then change it to 
 ### 3. Join league
 #### Joining as a single player isn't consistent
 I created some events, where I was obviously an event organizer. First I could join my events, but after some editions, I had no possibility to join my teams (received an error). Still I could join other events, that I didn't organize. Weird.
-Then I discovered why and it is even weirder. When the number of teams or players is not given, nobody can join an event. BUT number of players is not a mandatory field in the creation form. Why?
+Then I discovered why and it is even weirder. When the number of teams or players is not given, nobody can join an event. BUT the number of players is not a mandatory field in the creation form. Why?
 #### Number of players/teams: bug 1
-As described, the number of teams doesn't work correctly. If you put there 0, you still can join event. If you put there nothing, you can't. 
+As described, the number of teams doesn't work correctly. If you put there 0, you still can join an event. If you put there nothing, you can't. 
 #### Number of players/teams: bug 2
-If you put 2 in the number of players, you still can join an event even when you third player. But you are not shown in the event info("Uebersicht") or playing schedule.
+If you put 2 in the number of players, you still can join an event even when you are third player. But you are not shown in the event info("Uebersicht") or playing schedule.
 
 #### Joining as a team has not been possible by the testing.
 
@@ -58,7 +58,7 @@ Leaving league is possible even after registration and start deadline. Basically
 ### 6. Playing schedule and event info (PS and EI).
 #### No playing schedule for swiss system
 #### Event info is weird
-I joined my event with two players. In the event info you can both of us with labels "Gewinner 35" and "Gewinner 36". What does it mean? Besides, you see mail addresses of players instead of actual names (participation art - single player). 
+I joined my event with two players. In the event info you can see both of us with labels "Gewinner 35" and "Gewinner 36". What does it mean? Besides, you see mail addresses of players instead of actual names (participation art - single player). 
 #### Editing events doesn't influence PS and EI
 I had an event for two single players and three players joined. PS and EI showed two first players. Then I changed the number of players to three. PS and EI remained unchanged. 
 
