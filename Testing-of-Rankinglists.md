@@ -49,4 +49,4 @@ When doing this with another account it gives a error message
 When joining with the first team the "Platzierung " says "Gewinner 49". When joining with the second team the "Platzierung" says "Gewinner 50". When joining again I am "Gewinner 51" So counting upwards.
 
 ## Links
-[Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
+[Workflows](https://drive.google.com/open?id=1qaI2kJObPioUPWSJq1TZmHB3mQLhbiaX)
