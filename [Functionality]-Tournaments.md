@@ -42,7 +42,7 @@ This function is not supported yet.
 * As the opponent I could **not** verify the result
 * Since results can be entered before the deadline has ended, a user can leave the event after results for the user have been added –> this leads to an error of the overview page
 * It is also possible to leave the event after the deadline has passed –> the same errors can occur
-* I can edit the results of matches I did not participated in
+* I can edit the results of matches I did not participated in – even if I am **not** logged in
 
 #### Evaluation
 Right now only the first and second place are visible after all results have been entered
