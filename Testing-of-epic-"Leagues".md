@@ -13,5 +13,8 @@ Here you will find the results of league testing.
 Text and diagram tbd
 
 #### Not given participation art -> no possibility to join event
-Create event without giving participation art explicitly (single player or team). When you open the created event, you see single player chosen by default. But if you try to join event as single player, you receive an error. Registration deadline is valid, role of user - event organizer. 
+Create event without giving participation art explicitly (single player or team). When you open the created event, you see single player chosen by default. But if you try to join event as single player, you receive an error. Registration deadline is valid, the role of user - event organizer. 
+
+#### Checkbox _Show all events_ doesn`t work correctly
+Sign in on the platform. Go to _Events_ page. Choose "Show all events" results in error page. When user is signed off, the checkbox works and shows funny events without dates.
 
