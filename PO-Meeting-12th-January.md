@@ -20,7 +20,7 @@ Therefore to each epic (epics: profile, team, design, league, tournament, rankin
 
 The assignment is as follows:
 
-| Epic  |    responsible PO     |  documentation|
+| Epic  |    responsible PO     | link to documentation|
 |----------|:-------------:|------:|
 | Profil | Dimitrii | todo |
 | Teams | Marcel | todo |
