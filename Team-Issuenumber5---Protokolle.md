@@ -1,5 +1,3 @@
-# Protokolle von Team issuenumber5
-
 Unsere Treffen werden folgendermaßen dokumentiert:
 - Daily Scrum: wird intern vom Scrum Master festgehalten (primär auf Post-Its)
 - Review/Retro/Planning: Ergebnisse werden in Folien festgehalten, die für jedes Treffen neu vorbereitet werden
