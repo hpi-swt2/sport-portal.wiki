@@ -1,4 +1,4 @@
-##Agenda
+## Agenda
 * Customermeeting Protocol
 * Collection of all major processes the platform should support
 * Testingroutine of Functionality
@@ -13,3 +13,35 @@ The following processes should be supportet:
 
 ![image](https://user-images.githubusercontent.com/29160369/34904977-4fd3aa50-f850-11e7-87a7-edc5c0376065.png)
 
+## How to test the platform's functionality
+
+Beside the acceptance tests of the responsible PO there should be a second thorough test of all the mayor functionalities.
+Therefore to each epic (epics: profile, team, design, league, tournament, rankinglist) another PO is assigned who is responsible for testing all features concerned with this epic.
+
+The assignment is as follows:
+
+| Epic  |    responsible PO     |  documentation|
+|----------|:-------------:|------:|
+| Profil | Dimitrii | todo |
+| Teams | Marcel | todo |
+| Matches | Merlin | todo |
+| League | Svitlana | todo |
+| Tournament | Pius | todo |
+| Rankinglist | Jonas | todo |
+
+
+
+### Testing scope
+
+As tester your are responsible to find bugs and problems concerning your epic.
+It is important to focus not only on your own epic but also test functionality of the interaction between multiple others. 
+For example as tester of _team_ you need to test the process of joining an event as team, or what happens if you change your email/name in your personal account and whether this is updated on the team page as well.
+
+### Documentation
+
+Your testing needs to be documented in such a form that problems become clear and are easily reproducable for someone else.
+As documentation there should be a wiki page for each epic. The page should contain all the testet processes, so someone else can check easily whether something is missing. The Wikipages should be linked here
+
+The processes itself should be documented in a process diagram. (Example will follow soon)
+
+All Diagrams should be build using (draw.io)[draw.io] and the documents should be saved in this (GDrive Folder)[https://drive.google.com/file/d/1CMqbrCAJ7Yb4QXeTuEezlQdhW2-TTJaF/view?usp=sharing]. For each epic there should be a separate folder and the diagrams should be named like this: **epic_descriptiveName** example: _team_teamErstellen_
