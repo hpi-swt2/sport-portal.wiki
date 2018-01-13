@@ -47,5 +47,14 @@ You can always delete an event (when anybody is registered, when registration is
 #### No possibility to finish event
 When end deadline is reached, you still can change everything. 
 
+### 5. Leave league
+Leaving league is possible even after registration and start deadline. Basically, you can leave anytime :)
+
+### 6. Playing schedule and event info
+#### No playing schedule
+I joined an event with two different users. The schedule wasn't calculated. I tried to change players number to 2, reschedule deadlines. No effect.
+
+### 7. Event winner
+
 ## Links
 [Workflows](https://drive.google.com/file/d/11GjGfaobO8w-2L1o0Mo39grFHcordCeo/view?usp=sharing)
