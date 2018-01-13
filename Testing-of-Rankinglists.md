@@ -40,7 +40,7 @@ When doing this with another account it gives a error message
 
 ### 5. Leave Rankinglist
 
-### 6. Playing schedule and event info (PS and EI).
+### 6. Playing schedule and event info.
 #### No playing schedule due to an error
 
 
