@@ -25,7 +25,7 @@ The assignment is as follows:
 | Profil | Dimitrii | todo |
 | Teams | Marcel | todo |
 | Matches | Merlin | todo |
-| League | Svitlana | todo |
+| League | Svitlana |[League testing](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-epic-%22Leagues%22) |
 | Tournament | Pius | todo |
 | Rankinglist | Jonas | todo |
 
