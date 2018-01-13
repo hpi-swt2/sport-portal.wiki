@@ -1,7 +1,11 @@
 Here you will find the results of league testing.
 
 ## Open questions
-TBD
+* Make "Sportart" as a dropdown in creation form? Otherwise, you can put there whatever you want
+* Not registered user can open event description and event list. Ok?
+* What does the checkbox 'Alle Events anzeigen' mean? By checking an option you receive a list of events without start and end dates. Why?
+* Why is "Spieltagdauer" mandatory field in league creation form?
+
 ## Bugs
 
 ### 1. Create league
