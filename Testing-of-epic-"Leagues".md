@@ -4,6 +4,10 @@ Here you will find the results of league testing.
 TBD
 ## Bugs
 
-#### Process 1: create league
+### 1. Create league
 
 Text and diagram tbd
+
+#### Not given participation art -> no possibility to join event
+Create event without giving participation art explicitly (single player or team). When you open the created event, you see single player chosen by default. But if you try to join event as single player, you receive an error. Registration deadline is valid, role of user - event organizer. 
+
