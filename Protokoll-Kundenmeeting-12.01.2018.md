@@ -46,7 +46,7 @@ Hier ist Joinen noch nicht möglich, an dem Problem wird aber gerade gearbeitet.
 
 #### Matches
 * Wenn beide Player Ergebnis bestätigen, dann ist das letztendlich
-* Andere Teilnehmer darf man nicht ändern können, als Teilnehmer darf man nicht in Spielen von anderen Einstellungen (Ort, Zeit, Teilnehmer) ändern dürfen
+* Andere Teilnehmer darf man nicht ändern können, als Teilnehmer darf man nicht in Spielen von anderen Einstellungen (Ort, Zeit, Teilnehmer) ändern dürfen. So war es möglich sich selbst ins Finale ein zu schreiben.
 * Organisator soll weiterhin alles ändern dürfen
 * Von Match kann man nicht mehr zurück zum Spielplan
 * Matches sind noch z.t auf Englisch, die wird überarbeitet
@@ -69,6 +69,8 @@ Hier ist Joinen noch nicht möglich, an dem Problem wird aber gerade gearbeitet.
 Bild von Kunden
 Aufteilung zwischen Teams und aktuelle Priorisierung
 
+![image](https://user-images.githubusercontent.com/29160369/34906991-dfb3168e-f877-11e7-8360-dfb4abfb7049.png)
+![image](https://user-images.githubusercontent.com/29160369/34906997-fcfb6cf0-f877-11e7-8493-04f08182baa3.png)
 
 ## Namensvorschläge
 Aus gegebenen Namensvorschlägen wurde **Sportify** ausgewählt. Falls Sportify zu den Rechtsproblemen führt, wird **Sportal** benutzt. 
