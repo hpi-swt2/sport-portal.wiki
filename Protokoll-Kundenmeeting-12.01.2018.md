@@ -66,11 +66,18 @@ Hier ist Joinen noch nicht möglich, an dem Problem wird aber gerade gearbeitet.
 
 ## Besprechung und Priorisierung von Features
 
-Bild von Kunden
-Aufteilung zwischen Teams und aktuelle Priorisierung
-
 ![image](https://user-images.githubusercontent.com/29160369/34906991-dfb3168e-f877-11e7-8360-dfb4abfb7049.png)
 ![image](https://user-images.githubusercontent.com/29160369/34906997-fcfb6cf0-f877-11e7-8493-04f08182baa3.png)
 
+Um die zu Garantieren, dass die Probleme in den Kernfunktionen behoben werden können, haben wir die Zahl der neuen Features auf das wichtigste reduziert. Zunächst sollen oben angesprochene Probleme behoben werden. Darüberhinaus werden folgende Features entwickelt:
+
+### Neue Fetures
+
+* Kacheldesign für Events und Teams
+* Ein Dashboard auf der der User schnell seine Events und Teams finden kann
+* Notifications (in Form von Emails) für z.B ausstehende Spiele, etc.
+* Möglichkeit Spieltage zu verschieben (Start und Enddatum manuel verändern)
+
+
 ## Namensvorschläge
-Aus gegebenen Namensvorschlägen wurde **Sportify** ausgewählt. Falls Sportify zu den Rechtsproblemen führt, wird **Sportal** benutzt. 
+Aus gegebenen Namensvorschlägen wurde **Sportify** ausgewählt. Falls Sportify zu Rechtsproblemen führt, wird **Sportal** benutzt. 
