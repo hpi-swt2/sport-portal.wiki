@@ -10,7 +10,7 @@
 ## Protocols
 [Scrum Master Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meeting-of-Scrum-Masters)  
 [Product Owner Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-POs)  
-[Issuenumber5 Protocols(https://github.com/hpi-swt2/sport-portal/wiki/Team-Issuenumber5---Protokolle)
+[Issuenumber5 Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Team-Issuenumber5---Protokolle)
 [Bruteforce Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Meetings-of-Team-Brute-Force)  
 [Flexibus Protocols](https://github.com/hpi-swt2/sport-portal/wiki/Retrospective-Team-Flexibus)  
 [SWTeam Protocols](https://github.com/hpi-swt2/sport-portal/wiki/SWTeam-Meetings)
