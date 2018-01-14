@@ -23,7 +23,7 @@ The assignment is as follows:
 | Epic  |    responsible PO     | link to documentation|
 |----------|:-------------:|------:|
 | Profil | Dimitrii | todo |
-| Teams | Marcel | todo |
+| Teams | Marcel | [teams testing] (https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Teams)|
 | Matches | Merlin | [look here](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Matches-(not-only-but-primarily)) |
 | League | Svitlana |[League testing](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Leagues) |
 | [Tournament](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) | Pius | [Docs](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) |
