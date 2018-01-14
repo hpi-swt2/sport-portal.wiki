@@ -24,7 +24,7 @@ The assignment is as follows:
 |----------|:-------------:|------:|
 | Profil | Dimitrii | todo |
 | Teams | Marcel | todo |
-| Matches | Merlin | todo |
+| Matches | Merlin | [look here](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Matches-(not-only-but-primarily)) |
 | League | Svitlana |[League testing](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Leagues) |
 | [Tournament](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) | Pius | [Docs](https://github.com/hpi-swt2/sport-portal/wiki/%5BFunctionality%5D-Tournaments) |
 | Rankinglist | Jonas | [Testing of Rankings](https://github.com/hpi-swt2/sport-portal/wiki/Testing-of-Rankinglists) |
