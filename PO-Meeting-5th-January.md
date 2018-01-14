@@ -124,4 +124,4 @@
 - sprint planing
 
 ### Next customer meeting
-[see other page](https://github.com/hpi-swt2/sport-portal/wiki/Kundentreffen)
+[Customer Meeting preparation](https://github.com/hpi-swt2/sport-portal/wiki/Kundentreffen)
