@@ -122,7 +122,6 @@
   - what should be included
   - discuss existing ideas
 - sprint planing
-- 
 
 ### Next customer meeting
 [see other page](https://github.com/hpi-swt2/sport-portal/wiki/Kundentreffen)
