@@ -40,7 +40,7 @@ For example as tester of _team_ you need to test the process of joining an event
 ### Documentation
 
 Your testing needs to be documented in such a form that problems become clear and are easily reproducable for someone else.
-As documentation there should be a wiki page for each epic. The page should contain all the testet processes, so someone else can check easily whether something is missing. The Wikipages should be linked [here](https://github.com/hpi-swt2/sport-portal/wiki/Sportify-functionality) and in the table above.
+As documentation there should be a wiki page for each epic. The page should contain all the tested processes, so someone else can check easily whether something is missing. The Wikipages should be linked [here](https://github.com/hpi-swt2/sport-portal/wiki/Sportify-functionality) and in the table above.
 
 The processes itself should be documented in a process diagram. (Example will follow soon)
 
