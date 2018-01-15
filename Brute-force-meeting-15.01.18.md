@@ -1,7 +1,12 @@
 ## Agenda
-*PO Questions
 
-### PO Questions
+## TOP 1: SM-Meeting
 
-* decide whether playing schedule should be displayed before event start or not
- 
+## TOP 2: Review
+
+## TOP 3: PO Questions
+- should the playing schedule be displayed before event start or not
+
+## TOP 3: Retro
+
+## TOP 4 Planning
