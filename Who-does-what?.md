@@ -142,6 +142,9 @@ We want to...
 ## Team Pius (issue number 5)
 
 ## Team Svitlana (kickerz)
+* implement automated notifications
+* enhance results table for evens
+* extend team management and increase usability
 
 ## Team Merlin (SWTeam)
 
@@ -171,12 +174,8 @@ team will be responsible for that
 ## TODO 
 
 Teams
-* sollen ein Logo/ Bild haben
-* Frage: haben Teams eine feste Größe?
-* Team Liste soll anzeigen wie viele Plätze belegt sind7/8
+
 * Sportart soll in Liste angezeigt werden
-* Teilnehmerliste soll auf Teampage angezeigt werden
-* Beitreten soll möglich sein
 
 
 ## Future stuff
