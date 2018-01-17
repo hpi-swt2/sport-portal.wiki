@@ -17,7 +17,8 @@
 - 2er Gruppen besser, man fühlt sich verantwortlich, Pair Programming gut möglich
 
 #### - 
-- Dependency auf Sign In / Up
+- Dependency auf Sign In / Up --> User Stories kleiner machen (obwohl das hier nicht viel gebracht hätte)
+- steile Lernkurve beim Precompilen von Assets --> PR Deployment schafft Abhilfe!
 - Dima kann erst spät abnehmen bzw. bekommt erst sehr knapp vorm Treffen die Möglichkeit, Feedback zu geben --> Vortreffen immer montags, 11:30 Uhr, Ziel: schon am Montag alles fertig haben
 - "Blocker" aus der User Story besser antizipieren --> im Planning genauer raufschauen
 - Spät angefangen --> früher anfangen
