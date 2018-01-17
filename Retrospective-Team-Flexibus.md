@@ -13,7 +13,12 @@
 ## 17.01.18
 #### + 
 - sehenswerte Arbeit als Designteam +1
+- Marius fand den Sprint toll, hat sehr früh und vorbildlich angefangen
+- 2er Gruppen besser, man fühlt sich verantwortlich, Pair Programming gut möglich
 
 #### - 
 - Dependency auf Sign In / Up
-- Dima kann erst spät abnehmen bzw. bekommt erst sehr knapp vorm Treffen die Möglichkeit, Feedback zu geben --> früher anfangen, Dev + PO gehen aktiv aufeinander zu
+- Dima kann erst spät abnehmen bzw. bekommt erst sehr knapp vorm Treffen die Möglichkeit, Feedback zu geben --> Vortreffen immer montags, 11:30 Uhr, Ziel: schon am Montag alles fertig haben
+- "Blocker" aus der User Story besser antizipieren --> im Planning genauer raufschauen
+- Spät angefangen --> früher anfangen
+- failende Tests, ohne dass man was dran geändert hat --> in Code Review besser gucken, ob die Tests robust sind
