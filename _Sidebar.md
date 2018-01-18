@@ -5,6 +5,7 @@
 [Link Overview](https://github.com/hpi-swt2/sport-portal/wiki/Linkliste)  
 [Bug Reporting](https://github.com/hpi-swt2/sport-portal/wiki/Bug-reporting)  
 [Cheatsheet](https://github.com/hpi-swt2/sport-portal/wiki/Cheatsheet)
+[TODO List](https://github.com/hpi-swt2/sport-portal/wiki/TODO-List)
 ## Architecture
 [Event Model](https://github.com/hpi-swt2/sport-portal/wiki/Das-Event-Model)
 ## Protocols
