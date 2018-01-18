@@ -11,3 +11,4 @@
 - [Who does what](https://github.com/hpi-swt2/sport-portal/wiki/Who-does-what%3F)
 - [Linkliste](Linkliste)
 - [Cheat sheet](https://github.com/hpi-swt2/sport-portal/wiki/Cheatsheet)
+- [TODO List](https://github.com/hpi-swt2/sport-portal/wiki/TODO-List)
