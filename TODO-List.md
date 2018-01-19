@@ -11,6 +11,10 @@ This is a list of all tasks that needs to be done before the end of the project.
 ## Medium
 
 * icons for buttons in event list and playing schedule
-* could there occur some problems with deadline and start date on the same day?
 
 ## Low
+
+## important questions
+
+* could there occur some problems with deadline and start date on the same day?
+* what happens if I delete an account/team/event - side effects on events they participated in / participants of the event
