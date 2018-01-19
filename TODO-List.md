@@ -7,6 +7,7 @@ This is a list of all tasks that needs to be done before the end of the project.
 * remove unimplemented fields from dropdown menus (gamesystems and participant selection)
 * design for event pages
 * rename sport portal to sportify everywhere
+* mobile optimization for event page, playing schedule, etc.
 
 ## Medium
 
