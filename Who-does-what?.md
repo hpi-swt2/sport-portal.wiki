@@ -28,10 +28,10 @@ We want to...
 
 ## Team Merlin (SWTeam)
 
-* OpenID integration (#58 and #59)
-* unique email addresses #56
-* forgot password mechanism #55
-* a part of #57 - confirmation Emails (notification emails)
+* OpenID integration ([#58](https://github.com/hpi-swt2/sport-portal/issues/58) and [#59](https://github.com/hpi-swt2/sport-portal/issues/59))
+* unique email addresses [#56](https://github.com/hpi-swt2/sport-portal/issues/56)
+* forgot password mechanism [#55](https://github.com/hpi-swt2/sport-portal/issues/55)
+* a part of [#57](https://github.com/hpi-swt2/sport-portal/issues/57) - confirmation Emails (notification emails)
 
 ## Team Dmitrii (Flexibus)
 
@@ -63,9 +63,9 @@ We want to...
 
 ## Team Merlin (SWTeam)
 
-* adjust the create Event page for Tournaments #104
-* begin implementing a schedule for tournaments #169
-* begin Tournament overview table #170
+* adjust the create Event page for Tournaments [#104](https://github.com/hpi-swt2/sport-portal/issues/104)
+* begin implementing a schedule for tournaments [#169](https://github.com/hpi-swt2/sport-portal/issues/169)
+* begin Tournament overview table [#170](https://github.com/hpi-swt2/sport-portal/issues/170)
 
 ## Team Dmitrii (Flexibus)
 
@@ -115,11 +115,11 @@ We want to ...
 ## Team Merlin (SWTeam)
 
 We want to...
-* finish #169 and #170
-* adjust Event page (#244) and show winners on it #171
-* merge the 3 profile pages #245
-* work on email notifcations #57 
-* adjust password confirmation when changing account settings (#242 and #243) 
+* finish [#169](https://github.com/hpi-swt2/sport-portal/issues/169) and [#170](https://github.com/hpi-swt2/sport-portal/issues/170)
+* adjust Event page ([#244](https://github.com/hpi-swt2/sport-portal/issues/244)) and show winners on it [#171](https://github.com/hpi-swt2/sport-portal/issues/171)
+* merge the 3 profile pages [#245](https://github.com/hpi-swt2/sport-portal/issues/245)
+* work on email notifcations [#57](https://github.com/hpi-swt2/sport-portal/issues/57) 
+* adjust password confirmation when changing account settings ([#242](https://github.com/hpi-swt2/sport-portal/issues/242) and [#243](https://github.com/hpi-swt2/sport-portal/issues/243)) 
 
 ## Flexibus
 
@@ -143,12 +143,17 @@ We want to...
 
 ## Team Svitlana (kickerz)
 * implement automated notifications
-* enhance results table for evens
+* enhance results table for events
 * extend team management and increase usability
 
 ## Team Merlin (SWTeam)
+* implement verification via e-mail [#57](https://github.com/hpi-swt2/sport-portal/issues/57) 
+* make them "back"-buttons work right [#375](https://github.com/hpi-swt2/sport-portal/issues/375)
+* faster OpenID signup [#373](https://github.com/hpi-swt2/sport-portal/issues/373)
+* instant profile picture upload on edit page (aka preview) [#370](https://github.com/hpi-swt2/sport-portal/issues/370)
+* checkbox for Tournament 3rd place match found in[#168](https://github.com/hpi-swt2/sport-portal/issues/168)
 
-## Team Dmitri (Flexibus)
+## Team Dmitrii (Flexibus)
 
 # TODOs
 This is a list of things we need to to in the following sprints, but its not determined yet which
