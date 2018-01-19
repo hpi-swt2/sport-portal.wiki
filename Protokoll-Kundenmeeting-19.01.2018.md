@@ -8,3 +8,4 @@
 * Gruppierung der Felder
 * Feedback zur Spieltabelle
 * Feedback zum Multipage Spielplan
+* [Vereinfachter Spielplan](https://github.com/hpi-swt2/sport-portal/issues/300)
