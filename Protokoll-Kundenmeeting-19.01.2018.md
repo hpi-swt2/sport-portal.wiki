@@ -1,7 +1,10 @@
 ## Questions
 
-* fields for dropdown of "Sportarten"
-* game day dates
-* Verlassen eines events wann möglich?
-* Spieltaglänge und Ende bestimmen
-* turniere ohne Daten
+* Dropdownfelder für "Sportarten" : Weitere Sportartenhinzufügen?
+* Spieltage festlegen
+* Turniere ohne Spieltagdaten
+* Verlassen eines Events wann möglich? Aktuell bis zum Start des Events
+* Ende eines Events bestimmen: Ende fest wählen oder Spieltaglänge festlegen
+* Gruppierung der Felder
+* Feedback zur Spieltabelle
+* Feedback zum Multipage Spielplan
