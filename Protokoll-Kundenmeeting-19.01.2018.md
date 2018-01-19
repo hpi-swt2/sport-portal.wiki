@@ -1,7 +1,7 @@
 ## Questions
 
 * Dropdownfelder für "Sportarten" : Weitere Sportartenhinzufügen?
-* Spieltage festlegen
+* Spieltage festlegen (ausreichend ohne Stunden?)
 * Turniere ohne Spieltagdaten
 * Verlassen eines Events wann möglich? Aktuell bis zum Start des Events
 * Ende eines Events bestimmen: Ende fest wählen oder Spieltaglänge festlegen
