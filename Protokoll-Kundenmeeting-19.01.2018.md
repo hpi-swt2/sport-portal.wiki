@@ -23,5 +23,7 @@
 
 - 279/bruteforce/group-related-fields
 - bruteforce/233/archived-events
+- bruteforce/#324/add-sporttype-dropdown-in-event-creation
+
 
 
