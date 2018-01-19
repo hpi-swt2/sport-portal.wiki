@@ -1,3 +1,5 @@
+## Agenda
+
 ## Questions
 
 * Dropdownfelder für "Sportarten" : Weitere Sportartenhinzufügen?
@@ -9,4 +11,10 @@
 * Feedback zur Spieltabelle
 * Feedback zum Multipage Spielplan
 * [Vereinfachter Spielplan](https://github.com/hpi-swt2/sport-portal/issues/300) Spielergebnisse direkt im Spielplan oder auf der Matchseite eintragen? (Matchseite eventuell als popup)
+
+## Branches
+
+- 279/bruteforce/group-related-fields
+- bruteforce/233/archived-events
+
 
