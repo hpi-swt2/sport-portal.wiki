@@ -1,4 +1,4 @@
-**Anwesende:** @MarcelSchmidberger @JonasPohlmann (Protokollant) @SvitlanaKalancha @KevinRichley @RalfTeussner
+**Anwesende:** @MarcelSchmidberger @JonasPohlmann (Protokollant) @SvitlanaKalancha @PiusLadenburger @KevinRichley @RalfTeussner
 
 ## Agenda
 
