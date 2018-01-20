@@ -19,7 +19,7 @@
    * Wäre schön, wenn Ergebnisse auch auf dem Spielplan eingetragen werden könnten, dies ist aber nur für Organizer/Admin relevant, da Spieler nur eigene Matches bearbeiten können sollen
  
 
-###Protokol Jonas
+### Protokol Jonas
 4. Kunden Meeting
 
 "#d-18-01-19"
