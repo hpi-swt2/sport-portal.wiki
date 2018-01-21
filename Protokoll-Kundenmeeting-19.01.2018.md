@@ -32,6 +32,10 @@
     -   Messages, die oben beim erstellen von einem Team, nachdem Registrieren, etc. ... angezeigt werden, bleiben dort. Es wäre besser wenn diese nach einer gewissen Zeit verschwinden\
         _Ergebnis_
     -   Falls Kapazität besteht, sollen solche Benachrichtigungen wieder nach kurzer Zeit verschwinden (Unwahrscheinlich)\
+- Messages kleben unter Header
+   - Die Messages sind zu weit oben und werden teilweise vom Header überdeckt.\
+  _Ergebnis_
+   - Die POs nehmen an, dass dies im Rahmen der Überarbeitung des Dashboard behoben wird. Ansonsten werden wir dies für die Kanban-Woche aufnehmen.
 -   Profil bearbeiten und Profil Menü
     -   Es war unklar was der Unterschied zwischen Profil bearbeiten und Profil etc. war\
         _Ergebnis_
@@ -40,6 +44,10 @@
     -   Das Telegram Benutzersymbol unter Profil wurde nicht korrekt angezeigt\
         _Ergebnis_
     -   Die POs haben versichert, dass dieses Symbol noch an das Design angepasst wird\
+- Accounlöschen Link sieht lieblos aus
+   - Auf der Profilbearbeiten-Seite scheint der Accountlöschen-Link nicht in das Design zu passen.\
+  _Ergebnis_
+   - Die POs wollen dies nochmal mit dem Designer besprechen.
 -   Umleitung Profilseite nach Profilaktualisierung
     -   Wenn das Profil aktualisiert wird, wird man zurzeit auf das *Dashboard* umgeleitet\
         _Ergebnis_
@@ -54,6 +62,11 @@
         -   Die Woche mit Montag starten
         -   Das Datumsformat in deutscher Schreibweise sein
         -   Die Bennenung der Tage auch in Deutsch sein
+        -   Das Datum im Feld dem Format dd.mm.yyyy (anstatt yyyy-mm-dd) sein
+- Sinn des Feldes "Spieltagdauer" nicht klar
+   - Dem Kunden war die Bedeutung der Option "Spieltagdauer" beim Erstellen eines Events nicht ersichtlich.\
+  _Ergebnis_
+   - Das Feld gibt die Dauer der Spieltage an. Die POs erklären, dass dies jedoch in diesem Sprint geändert wird, sodass einerseits das Enddatum berechnet wird und Spieltage mit unterschiedlicher Länge unterstützt werden.
 -   Event erstellen --> Teilnahmeform
     -   Das Label "Teilnahmeform" beim Eventerstellen soll aussagekräftiger sein\
         _Ergebnis_
@@ -70,6 +83,10 @@
     -   Es war unklar ob eine Teilnehmeranzahl bei einer Rangliste Sinn macht\
         _Ergebnis_
     -   Die POs und der Kunde haben sich geeinigt, dass das Feld Teilnehmeranzahl da bleibt\
+- Standardwerte für die Metriken in Ranglisten
+   - Es war nicht ganz ersichtlich, was der Sinn des "Anfangswert"-Feldes bei Ranglisten ist.\
+  _Ergebnis_
+   - [ ] Dies ist der initiale Wert für die Rangmetrik, die jeder neue Teilnehmer erhält. Die POs wollen recherchieren, ob es sinnvolle Standardwerte dafür gibt, die eingetragen werden können.
 -   Design
     -   Es wurde das zukünftige Design der Events, Teampages, etc. ... gezeigt\
         _Ergebnis_
@@ -90,6 +107,10 @@
     -   Im Design Konzept steht ein Button Team beitreten. Dies ist im Moment noch nicht implementiert, da nur Team Mitglieder jemand anderen hinzufügen können\
         _Ergebnis_
     -   Wir brauchen einen Text der sagt, dass man eins der Teammitglieder fragen muss damit man hinzugefügt werden.\
+-   Dashboard
+    -   Die Kunden schlagen vor, noch eine Kategorie "Ausstehende Spiele" hinzuzufügen, damit der Nutzer noch sieht, wo er/sie Ergebnisse eintragen muss.\
+        _Ergebnis_
+    -   Die POs halten dies für eine gute Idee, sehen es aber als unwahrscheinlich an, dass dies noch umgesetzt werden kann.\
 
 ## 2. Ergänzende Fragen
 
