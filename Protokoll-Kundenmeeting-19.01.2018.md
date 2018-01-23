@@ -6,7 +6,7 @@
 - Keven Richly
 - Ralf Teusner
 
-## 0. Allgemeins
+## 0. Allgemeines
 -   Feedback zum Protokoll
     -   Wir werden in Zukunft das Protokoll weiter strukturieren\
         _Ergebnis_
