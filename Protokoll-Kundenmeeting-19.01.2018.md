@@ -3,8 +3,8 @@
 - Jonas Pohlmann (Protokollant)
 - Svitlana Kalancha
 - Pius Ladenburger (Zweitprotokollant)
-- Keven Richley
-- Ralf Teussner
+- Keven Richly
+- Ralf Teusner
 
 ## 0. Allgemeins
 -   Feedback zum Protokoll
