@@ -8,5 +8,5 @@ Index page for Scrum master meetings
 * [15.12.17](https://github.com/hpi-swt2/sport-portal/wiki/Scrum-master-meeting-15.12.17)  
 * [12.01.18](https://github.com/hpi-swt2/sport-portal/wiki/Scrum-master-meeting-12.01.18)
 * [19.01.18](https://github.com/hpi-swt2/sport-portal/wiki/Scrum-master-meeting-19.01.18)
-
+* [27.01.18](https://github.com/hpi-swt2/sport-portal/wiki/Scrum-master-meeting-27.01.18)
 
