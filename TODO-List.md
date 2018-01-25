@@ -15,6 +15,8 @@ This is a list of all tasks that needs to be done before the end of the project.
 
 ## Low
 
+* explain "unbegrenzte Teilnehmerzahl" to user
+
 ## important questions
 
 * Can Admin/Organizer remove a joined player from an event ? 
