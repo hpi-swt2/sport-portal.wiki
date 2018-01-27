@@ -1,6 +1,7 @@
-## Agenda
+## Inhalt
 - Kanban-Week
 - Abschluss Präsentation
+- Generelles
 
 --------------------
 
@@ -11,7 +12,8 @@ Ergebnisse der Planung der Kanban-Week:
 - Das Board gilt für alle Teams
 - Wir Product Owner halten ein Column Limit für die To Do Spalte ein
 - Es gibt weiterhin Meetings mit den Teams
-- Während Kanban gibt es keine explizite Planungsphase mehr und die festen Teamzuteilungen lockern sich – dennoch wollen wir die User Stories Teams zuordnen, damit entsprechende Experten daran arbeiten können
+- Während Kanban gibt es keine explizite Planungsphase mehr und die festen Teamzuteilungen lockern sich – dennoch wollen wir die User Stories Teams zuordnen, damit entsprechende Experten daran arbeiten können]
+- Wir fokussieren uns in der Kanban-Woche darauf Bugs und Details zu beheben und vermeiden es, große Features anzufangen. Ziel ist es, dass die Kernworflows funktionieren nach der Woche.
 
 ## Abschlusspräsentation
 Es gibt zwei Teile der Präsentation: 1. Kundenpräsentation (wird bewertet), 2. Projektabschluss (informal, an Entwickler gerichtet).
