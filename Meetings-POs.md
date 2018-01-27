@@ -8,6 +8,7 @@ Index page for PO Meetings
 * [12.01.2018](https://github.com/hpi-swt2/sport-portal/wiki/PO-Meeting-12th-January)
 * [14.01.2018](https://github.com/hpi-swt2/sport-portal/wiki/PO-Meeting-14th-January)
 * [Kundenmeeting 19.01.2018](https://github.com/hpi-swt2/sport-portal/wiki/Protokoll-Kundenmeeting-19.01.2018)
+* [26.01.2018](https://github.com/hpi-swt2/sport-portal/wiki/Product-Owner-Meeting,-26.01.2018)
 
 ## Presentations
 TODO links to previous presentaions
