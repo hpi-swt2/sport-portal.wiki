@@ -44,5 +44,6 @@ Es gibt folgende Abschnitte:
 5. Fragen
 
 ## Generelles
-Am Ende des Projektes sollte im Wiki eine Dokumentation geben, was es am System noch zu machen gibt, was wir für den 5./6. Sprint planen würden, etc. ...  
+- Am Ende des Projektes sollte im Wiki eine Dokumentation geben, was es am System noch zu machen gibt, was wir für den 5./6. Sprint planen würden, etc. ...  
 Dies wird eine Aufgabenstellung des Teaching Teams sein und wird noch genauer spezifiziert.
+- Wir wollen vor dem nächsten Kundentreffen eine Testsitzung mit ein paar Entwicklern durchführen, um weitere Bugs zu finden und deren Aufwand zu schätzen.
