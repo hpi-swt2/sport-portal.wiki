@@ -3,21 +3,21 @@ This is a list of all tasks that needs to be done before the end of the project.
 
 ## High
 
-* real texts for landing page, leagues, tournaments, rankinglists, ...
-* remove unimplemented fields from dropdown menus (gamesystems and participant selection)
-* design for event pages
-* rename sport portal to sportify everywhere
-* design for player pages
-* playing schedule with updated matches
+- [] real texts for landing page, leagues, tournaments, rankinglists, ...
+- []  remove unimplemented fields from dropdown menus (gamesystems and participant selection)
+- []  design for event pages
+- []  rename sport portal to sportify everywhere
+- []  design for player pages
+- []  playing schedule with updated matches
 
 ## Medium
 
-* icons for buttons in event list and playing schedule
-* mobile optimization for event page, playing schedule, etc.
+- []  icons for buttons in event list and playing schedule
+- []  mobile optimization for event page, playing schedule, etc.
 
 ## Low
 
-* explain "unbegrenzte Teilnehmerzahl" to user
+- []  explain "unbegrenzte Teilnehmerzahl" to user
 
 ## important questions
 
