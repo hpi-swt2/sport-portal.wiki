@@ -18,6 +18,7 @@ This is a list of all tasks that needs to be done before the end of the project.
 ## Low
 
 - [ ]  explain "unbegrenzte Teilnehmerzahl" to user
+- [ ]  multiple organizers
 
 ## important questions
 
