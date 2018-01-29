@@ -15,8 +15,7 @@ This is a list of all tasks that needs to be done before the end of the project.
 - [ ] after updating your profile you should be routed to your profile page and not the dashboard
 - [ ] show how many players are joined in an event 
 - [ ] participants of matches should not be editable
-
-
+- [ ] participants should only be able to edit their matches, not the others
 
 ## Medium
 
