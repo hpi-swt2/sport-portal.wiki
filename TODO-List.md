@@ -9,6 +9,7 @@ This is a list of all tasks that needs to be done before the end of the project.
 - [ ]  rename sport portal to sportify everywhere
 - [ ]  design for player pages
 - [ ]  playing schedule with updated matches
+- [ ] back button to get from playing schedule to event page
 
 ## Medium
 
