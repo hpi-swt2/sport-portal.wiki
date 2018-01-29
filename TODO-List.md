@@ -1,5 +1,6 @@
 This is a list of all tasks that needs to be done before the end of the project.
 
+# Project
 
 ## High
 
@@ -42,3 +43,10 @@ This is a list of all tasks that needs to be done before the end of the project.
 * Can Admin/Organizer remove a joined player from an event ? 
 * could there occur some problems with deadline and start date on the same day?
 * what happens if I delete an account/team/event - side effects on events they participated in / participants of the event
+
+# PO Tasks
+
+- [ ] final presentation
+- [ ] documentation what could be done in the sprints 5 and 6
+- [ ] testing marathon
+- [ ]
