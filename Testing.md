@@ -3,22 +3,52 @@
 ### OpenID
 ### extern
 
+## Header
+
+* remove the "Event erstellen"
 
 ## Userpages
+
+* after changing the profile we want to get 
+
 
 ### Profile
 
 ### Dashboard
 
 
+
+
 ## Teams
+
+* default image for teams
 
 ## Events
 
+* Teamlimits werden nicht gespeichert
+
 ### Leagues
+
+* Tabelle nicht zentriert
+* Spieltage sollen nicht bei 
+* Startdatum vom ersten Spieltag ist buggy
+* nur organizer soll Datum ändern button 
+* startdatum soll vor enddatum liegen
 
 ### Tournaments
 
 ### Rankinglists
 
+## Matches
+
+* Spielart Best of in einer Zeile
+* Punkte für 
+* gameday ist hash 
+* man kann trotz best of 2 beliebig viele Ergebnisse eintragen
+
 ## Admin
+
+##General
+
+* einheitliches deutsches Datumsformat
+* java script muss z.t reloaded werden
