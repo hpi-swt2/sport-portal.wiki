@@ -55,7 +55,7 @@ The following will document occurring problems:
 
 ## Admin
 
-##General
+## General
 
 * einheitliches deutsches Datumsformat
 * java script muss z.t reloaded werden (Jascha Beste und Erik Ziegler für nähere Infos fragen)
