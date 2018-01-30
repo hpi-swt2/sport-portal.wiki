@@ -8,11 +8,11 @@ The following will document occurring problems:
 
 ## Header
 
-* remove the "Event erstellen"
+* "Event erstellen" im Header entfernen
 
 ## Userpages
 
-* after changing the profile we want to get to the profile
+* nach dem Bearbeiten des Profils soll man zur Profilseite und nicht zum Dashboard gelangen
 
 
 ### Profile
