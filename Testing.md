@@ -10,7 +10,7 @@
 
 ## Userpages
 
-* after changing the profile we want to get 
+* after changing the profile we want to get to the profile
 
 
 ### Profile
