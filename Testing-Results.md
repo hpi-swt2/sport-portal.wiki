@@ -21,7 +21,7 @@ The following will document occurring problems:
 
 ## Teams
 
-* default image for teams
+* default image für teams
 * Einzelspieler teams nicht anzeigen
 * team erstellen und direkt bild hochladen geht nicht
 
