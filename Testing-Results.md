@@ -39,7 +39,7 @@ The following will document occurring problems:
 
 ### Tournaments
 
-* ungenutzte Systeme entfernen (Merlin)
+* ungenutzte Systeme entfernen (Merlin) [#484](https://github.com/hpi-swt2/sport-portal/issues/484)
 
 ### Rankinglists
 
