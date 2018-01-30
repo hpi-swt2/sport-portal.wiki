@@ -15,4 +15,10 @@
 
 ## Events
 
+### Leagues
+
+### Tournaments
+
+### Rankinglists
+
 ## Admin
