@@ -12,7 +12,7 @@ The following will document occurring problems:
 
 ## Userpages
 
-* nach dem Bearbeiten des Profils soll man zur Profilseite und nicht zum Dashboard gelangen
+* nach dem Bearbeiten des Profils soll man zur Profilseite und nicht zum Dashboard gelangen (Merlin)
 
 
 ### Profile
