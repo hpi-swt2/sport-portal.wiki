@@ -28,16 +28,18 @@
 * Teamlimits werden nicht gespeichert
 * Name nach Namensänderungen bleibt bestehen
 
-
 ### Leagues
 
 * Tabelle nicht zentriert
-* Spieltage sollen nicht bei 
+* Spieltage sollen nicht bei 0 anfangen
 * Startdatum vom ersten Spieltag ist buggy
-* nur organizer soll Datum ändern button 
+* nur organizer soll Datum ändern button für andere nicht anzeigen
 * startdatum soll vor enddatum liegen
 
 ### Tournaments
+
+* ungenutzte 
+* 
 
 ### Rankinglists
 
