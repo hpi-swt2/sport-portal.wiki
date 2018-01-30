@@ -12,7 +12,7 @@ The following will document occurring problems:
 
 ## Userpages
 
-* nach dem Bearbeiten des Profils soll man zur Profilseite und nicht zum Dashboard gelangen (Merlin)
+* nach dem Bearbeiten des Profils soll man zur Profilseite und nicht zum Dashboard gelangen (Merlin) [#483](https://github.com/hpi-swt2/sport-portal/issues/483)
 
 
 ### Profile
