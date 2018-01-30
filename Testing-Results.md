@@ -21,27 +21,25 @@ The following will document occurring problems:
 
 ## Teams
 
-* default image für teams
-* Einzelspieler teams nicht anzeigen
-* team erstellen und direkt bild hochladen geht nicht
+* standard Bild für Teams
+* "Einzelspielerteams" nicht auf der "alle Teams" Seite anzeigen
+* Team erstellen und direkt Bild hochladen geht nicht(Bug), das Bild kann erst nach dem Erstellen des Teams hochgeladen werden
 
 ## Events
 
 * Teamlimits werden nicht gespeichert
-* Name nach Namensänderungen bleibt bestehen
+* Name eines Nutzers im Spielplan und in der Teilnehmerliste ändert sich nicht nach einer Namensänderungen des Nutzers
 
 ### Leagues
 
 * Tabelle nicht zentriert
-* Spieltage sollen nicht bei 0 anfangen
-* Startdatum vom ersten Spieltag ist buggy
-* nur organizer soll Datum ändern button für andere nicht anzeigen
-* startdatum soll vor enddatum liegen
+* Spieltage sollen nicht bei 0 anfangen (Marcel)
+* Startdatum vom ersten Spieltag ist buggy (Marcel)
+* nur organizer soll Datum ändern button für andere nicht anzeigen (Marcel)
 
 ### Tournaments
 
-* ungenutzte 
-* 
+* ungenutzte Systeme entfernen
 
 ### Rankinglists
 
@@ -59,4 +57,4 @@ The following will document occurring problems:
 ##General
 
 * einheitliches deutsches Datumsformat
-* java script muss z.t reloaded werden
+* java script muss z.t reloaded werden (Jascha Beste und Erik Ziegler für nähere Infos fragen)
