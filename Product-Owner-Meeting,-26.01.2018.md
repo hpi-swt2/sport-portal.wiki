@@ -21,15 +21,15 @@ Es gibt zwei Teile der Präsentation: 1. Kundenpräsentation (wird bewertet), 2.
 ### Kundenpräsentation
 Es gibt folgende Abschnitte:
 
-1. Problem
+1. Problem (Merlin, Pius)
    - Was ist der Kontext/Trend (viele Sportliegen/-wettbewerbe am HPI)
    - Was ist das daraus enstehende Problem (Organisation ist ein Nerv)
-2. Lösung
+2. Lösung (Svitlana)
    - Unsere Software
    - Vision
    - Prozesse/Workflows
    - ...
-3. Live Demo
+3. Live Demo (Jonas, Marcel)
    - Wir wollen unterschiedliche Abläufe mit einer Story präsentieren (ohne Bernd):
      - Anmelden
      - Dashboard
@@ -37,11 +37,13 @@ Es gibt folgende Abschnitte:
      - Event beitreten
      - Ranglisten
      - Event erstellen
-4. Abschluss
+4. Abschluss (Pius)
    - Zusammenfassung
    - Erste Schritte mit dem neuen System für Anwender
    - Nächste Schritte in der Entwicklung (was es noch zu erledigen gibt)
 5. Fragen
+
+Um das Design kümmert sich Dmitrii. Präsentieren werden voraussichtlich Jonas, Marcel und Pius.
 
 ## Generelles
 - Am Ende des Projektes sollte im Wiki eine Dokumentation geben, was es am System noch zu machen gibt, was wir für den 5./6. Sprint planen würden, etc. ...  
