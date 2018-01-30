@@ -1,6 +1,7 @@
 ## Login/Registrieren
 
 ### OpenID
+
 ### extern
 
 ## Header
@@ -16,16 +17,17 @@
 
 ### Dashboard
 
-
-
-
 ## Teams
 
 * default image for teams
+* Einzelspieler teams nicht anzeigen
+* team erstellen und direkt bild hochladen geht nicht
 
 ## Events
 
 * Teamlimits werden nicht gespeichert
+* Name nach Namensänderungen bleibt bestehen
+
 
 ### Leagues
 
@@ -45,6 +47,8 @@
 * Punkte für 
 * gameday ist hash 
 * man kann trotz best of 2 beliebig viele Ergebnisse eintragen
+* gewinnregel muss deutsch sein
+* löschen eines Matches löscht den Schedule
 
 ## Admin
 
