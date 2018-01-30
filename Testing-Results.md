@@ -1,3 +1,5 @@
+The following will document occurring problems:
+
 ## Login/Registrieren
 
 ### OpenID
