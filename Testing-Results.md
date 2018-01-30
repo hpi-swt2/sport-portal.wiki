@@ -8,7 +8,7 @@ The following will document occurring problems:
 
 ## Header
 
-* "Event erstellen" im Header entfernen
+* "Event erstellen" im Header entfernen (Dimitri)
 
 ## Userpages
 
