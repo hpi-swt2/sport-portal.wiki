@@ -51,6 +51,7 @@ The following will document occurring problems:
 * man kann trotz best of 2 beliebig viele Ergebnisse eintragen
 * gewinnregel muss deutsch sein
 * löschen eines Matches löscht den Schedule
+* "Erweitert" button im Event erstellen Formular ist merkwürdig positioniert
 
 ## Admin
 
