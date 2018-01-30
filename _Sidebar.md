@@ -7,7 +7,7 @@
 [Cheatsheet](https://github.com/hpi-swt2/sport-portal/wiki/Cheatsheet)  
 [TODO List](https://github.com/hpi-swt2/sport-portal/wiki/TODO-List)  
 [Sprints 5 + 6](https://github.com/hpi-swt2/sport-portal/wiki/Sprints-5-and-6)  
-[Core Features](https://github.com/hpi-swt2/sport-portal/wiki/Core-features)
+[Core Features](https://github.com/hpi-swt2/sport-portal/wiki/Core-features) 
 [Testing Results](https://github.com/hpi-swt2/sport-portal/wiki/Testing-Results)
 ## Architecture
 [Event Model](https://github.com/hpi-swt2/sport-portal/wiki/Das-Event-Model)  
