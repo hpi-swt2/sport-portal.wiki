@@ -39,7 +39,7 @@ The following will document occurring problems:
 
 ### Tournaments
 
-* ungenutzte Systeme entfernen
+* ungenutzte Systeme entfernen (Merlin)
 
 ### Rankinglists
 
