@@ -22,8 +22,8 @@ The following will document occurring problems:
 ## Teams
 
 * standard Bild für Teams
-* "Einzelspielerteams" nicht auf der "alle Teams" Seite anzeigen
-* Team erstellen und direkt Bild hochladen geht nicht(Bug), das Bild kann erst nach dem Erstellen des Teams hochgeladen werden
+* "Einzelspielerteams" nicht auf der "alle Teams" Seite anzeigen (Svitlana)
+* Team erstellen und direkt Bild hochladen geht nicht(Bug), das Bild kann erst nach dem Erstellen des Teams hochgeladen werden (Svitlana)
 
 ## Events
 
