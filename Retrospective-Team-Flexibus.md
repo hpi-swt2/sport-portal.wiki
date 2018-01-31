@@ -23,3 +23,24 @@
 - "Blocker" aus der User Story besser antizipieren --> im Planning genauer raufschauen
 - Spät angefangen --> früher anfangen
 - failende Tests, ohne dass man was dran geändert hat --> in Code Review besser gucken, ob die Tests robust sind
+
+## 31.01.18
+#### + 
+- früher angefangen, aber durch Blocker war das dann trotzdem nicht so erfolgreich
+- ernsthaftes Planning ist gut +1
+- Code und PO Reviews haben gut geklappt
+- guter letzter Sprint
+- guter Scrum Master
+- SM und PO als Firewall
+- PO: immer viele User Stories ins Sprint Backlog genommen und auch geschafft
+- PO: Gelernt: Wie schreibt man eine User Story? Annahmen ausräumen
+
+#### - 
+- Dependencies in diesem Sprint
+- PO-Review-Treffen hat nicht funktioniert --> individuelle Absprachen treffen
+- Überschätzung des Aufwands in diesem Sprint
+- User Stories sollten sich durch's gesamte System ziehen bei nächstem Projekt
+- Dev übernimmt aus seiner Sicht nur begrenzte Verantwortung (kam eher schlecht an)
+- Scrum-Overhead durch Meetings
+- Senior-Entwickler mit Erfahrung reinholen zum Schätzen beim nächsten Team
+- PO: eigene Entwicklungsumgebung oder mehr Deployments, um immer den aktuellen Stand testen zu können
