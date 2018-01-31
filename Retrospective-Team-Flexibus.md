@@ -24,7 +24,7 @@
 - Spät angefangen --> früher anfangen
 - failende Tests, ohne dass man was dran geändert hat --> in Code Review besser gucken, ob die Tests robust sind
 
-## 31.01.18
+## 31.01.18 (auch in Hinblick auf's nächste Softwareentwicklungsprojekt)
 #### + 
 - früher angefangen, aber durch Blocker war das dann trotzdem nicht so erfolgreich
 - ernsthaftes Planning ist gut +1
