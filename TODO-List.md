@@ -17,6 +17,7 @@ This is a list of all tasks that needs to be done before the end of the project.
 - [ ] show how many players are joined in an event 
 - [ ] participants of matches should not be editable
 - [ ] participants should only be able to edit their matches, not the others
+- [ ] Design for Permission denied - please log in error message and error messages in general
 
 ## Medium
 
@@ -48,5 +49,4 @@ This is a list of all tasks that needs to be done before the end of the project.
 
 - [ ] final presentation
 - [ ] documentation what could be done in the sprints 5 and 6
-- [ ] testing marathon
-- [ ]
+- [ ] [testing marathon](https://github.com/hpi-swt2/sport-portal/wiki/Testing-Results)
