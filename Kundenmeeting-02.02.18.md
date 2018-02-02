@@ -1,0 +1,39 @@
+# 5. Kunden Meeting
+
+## Anwesende 
+- Marcel Schmidberger
+- Jonas Pohlmann (Protokollant)
+- Svitlana Kalancha
+- Dmitrii Zhanamakov (Zweitprotokollant)
+- Keven Richly
+- Ralf Teusner
+
+## Punkte zu besprechen
+  - Aktueller Stand
+  - Feedback  Präsentation
+
+## Beschlüsse
+  - Labels auf der Eventseite sind etwas klein
+    - Diese sollen noch angepasst werden
+  - Label Teilnehmeranzahl ist unintuitiv wenn man keine Anzahl eingibt
+    - Daher soll es in Teilnehmerlimit umbenannt werden
+  - Verständnisabgleich Best of Speil
+    - Best of 3 soll heißen das man maximal 3 spiel ergebnisse hinzufügen kann was auch noch umgesetzt wird
+  - Es wäre schön wenn es noch ein Button gibt Event starten 
+    - Es ist unwahrscheinlich das es passiert aber falls Kapazität besteht wird es noch gemacht
+  - Auf dem Spielplan wäre es schön ein Button zu haben Ergebnisse hinzufügen
+    - Falls noch Kapazität bestehe wird ein solcher Button noch hinzugefügt
+  - Benachrichtigungseinstellungen sollen noch in das Profil wandern
+    - Aktuelle Einstellungen werden in das Profil übernommen
+  - Bei Team erstellen wäre ein dropdown menü für Sportarten nett
+    - Dies wäre noch optional hinzuzufügen
+  - Der Kapitän ist noch nicht erkennbar
+    - Die POs versichern: In einer Teamseite wird der Kapitän gehighlighted 
+  - Der Kunde würde gerne sehen was für E-Mails kommen
+    - Die POs werden dem Kunden zeigen was für E-Mails bisher versendet werden
+  - Dem Kunde wäre wichtig einen Link in der E-Mail zu bekommen um das Match einzutragen
+    - Unter der Annahme das kein großer Entwicklungaufwand nötig ist wird ein Link in die E-Mail für die Matchansetzung zum jeweiligen Spiel eingefügt
+  - Der Anfangswert einer Rangliste ist gerade noch bearbeitbar
+    - Die Kunden und POs haben sich darauf geeinigt, dass ein geeigneter Wert eingetragen wird der aber auch schon von Anfang an festgesetzt wird
+  - Auf der Eventübersichtsseite
+    - Wenn wir an den Kacheln der Eventseite noch rumbasteln soll noch ergänzt werden ob es für ein Eventtyp ist
