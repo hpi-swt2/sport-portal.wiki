@@ -36,11 +36,11 @@
   - Der Anfangswert einer Rangliste ist gerade noch bearbeitbar
     - Die Kunden und POs haben sich darauf geeinigt, dass ein geeigneter Wert eingetragen wird, der aber auch schon von Anfang an festgesetzt wird
   - Auf der Eventübersichtsseite fehlt noch der Eventtyp
-    - Wenn wir die Kacheln der Eventseite noch verändern soll der Eventtpy direkt mit ergänzt werden
-  - Events Kacheln: Anmeldefrist + Max. Spieleranzahl
-  - Labels und Inputtext - größer machen(in Formen)
-  - "Teilnehmeranzahl" umbennenen in "Teilnehmerlimit"
-  - Design von "erweitert" in Formular bearbeiten
-  - Event Page Design
+  - Wenn wir die Kacheln der Eventseite noch verändern soll der Eventtpy direkt mit ergänzt werden
+  - Unter Events Kacheln: Anmeldefrist + Max. Spieleranzahl
+  - Labels und Inputtext - größer machen (in Formen)
+  - "Teilnehmeranzahl" umbenennen in "Teilnehmerlimit"
+  - Design von "erweitert" in Formular - bearbeiten
+  - Event Page - Design machen
   - Bildergröße für Kacheln optimieren
  - "Benachrichtigseinstellungen" wandern in "Profil bearbeiten"
