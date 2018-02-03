@@ -4,10 +4,10 @@ This is a list of all tasks that needs to be done before the end of the project.
 
 ## High
 
-- [ ] real texts for landing page, leagues, tournaments, rankinglists, ...
+- [x] real texts for landing page, leagues, tournaments, rankinglists, ...
 - [ ] remove unimplemented fields from dropdown menus (gamesystems and participant selection)
 - [ ] design for event pages
-- [ ] rename sport portal to sportify everywhere
+- [x] rename sport portal to sportify everywhere
 - [ ] design for player pages
 - [x] playing schedule with updated matches
 - [ ] back button to get from playing schedule to event page
@@ -22,12 +22,11 @@ This is a list of all tasks that needs to be done before the end of the project.
 ## Medium
 
 - [ ] display upcoming matches on dashboard
-- [ ] use HPI images for landing page, etc
 - [ ] info messages should disappear shortly after they are shown
 - [ ] telegram icon in player profile is buggy 
 - [ ] date picker should be German, date layout as well
-- [ ] rename "Teilnehmerzahl" to "maximale Teilnehmer Zahl" in create event form
-- [ ] rename "Tore" to "Punkte" and "Punkte" to "Ligapunkte" in league ranking (propably rankinglist as well)
+- [x] rename "Teilnehmerzahl" to "maximale Teilnehmer Zahl" in create event form
+- [x] rename "Tore" to "Punkte" and "Punkte" to "Ligapunkte" in league ranking (propably rankinglist as well)
 - [ ] improve event end and gameday length to make them more intuitive
 - [ ] research about the start values from the ranking list, what should be entered
 
