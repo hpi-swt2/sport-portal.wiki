@@ -1,6 +1,6 @@
 ## Persona
 
-### Carl
+### Carl (gespielt von Marcel)
 
 * Carl HPI Student
 * Ersti
@@ -11,7 +11,7 @@
 * möchte seine Freunde dazu motivieren auch mit dem Kickern anzufangen
 * hat keine Erfahrung in der Organisation von Sport Events und wenig Zeit sich zu kümmern
 
-### Bernd
+### Bernd (gespielt von Jonas)
 
 * Bernd Stubs Tutor von Carl
 * Freunde von ihm haben an Sportify mitgearbeitet
@@ -20,9 +20,11 @@
 * sucht Ausgleich zum Studium
 * hat Platform schon einmal genutzt (dashboard ist bereits gefüllt)
 
-### Carls Freunde
+### Carls Freunde (nicht live vertreten, werden aber z.B. Events/ Teams bei der Demo beitreten)
 
 * Merle
+* Tom
+* Tanja
 
 
 ## Ablauf 
