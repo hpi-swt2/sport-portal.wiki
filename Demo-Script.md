@@ -64,7 +64,7 @@ Ich habe überhaupt keine Erfahrung mit sowas und habe ich auch nicht wirklich Z
 
 Bernd:
 
-Tatsächlich gibt es seit neuestem ein cooles Tool Sportify, dass ein paar Freunde von mir entwickelt haben. Es ermöglicht es dir Sportevents kinderleicht zu organisieren. In wenigen Klicks hast du den Event erstellt und dann läuft der praktisch von selbst. Schau es dir doch mal an, vielleicht kannst du ja dann einen eigenen organisieren. Ich glaub mit dem Schweizer System kann man einen event mit 
+Tatsächlich gibt es seit neuestem ein cooles Tool Sportify, dass ein paar Freunde von mir entwickelt haben. Es ermöglicht es dir Sportevents kinderleicht zu organisieren. In wenigen Klicks hast du den Event erstellt und dann läuft der praktisch von selbst. Schau es dir doch mal an, vielleicht kannst du ja dann einen eigenen organisieren. Ich glaub mit dem Schweizer System kann man einen event mit. Mach doch mal eine Tischkicker liga für unsere Stubsgruppe. Das wäre super cool 
 
 ### Resolution
 
@@ -77,7 +77,7 @@ Tatsächlich gibt es seit neuestem ein cooles Tool Sportify, dass ein paar Freun
   * stöbert und findet Bernds Tennisrangliste
   * findet Bernds Profil
   * Ich werde ersteinmal eine Tischkickerliga für meine Freunde erstellen um auszuprobieren wie das hier funktioniert
-* Event erstellen (falls möglich über template) alles soll heute geschehen, dass er das schnell testen kann, Schweizer System 
+* Event erstellen (falls möglich über template) alles soll heute geschehen, dass er das schnell testen kann, Schweizer System, best of three 
 * Event Beitreten
 * schickt Bernd den Link
 
