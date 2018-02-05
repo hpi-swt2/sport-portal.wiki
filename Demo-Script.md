@@ -47,7 +47,11 @@ Leider habe ich vor dem Studium kaum Kickererfahrung gesammelt sodass ich jetzt 
 
 Off:
 
-Carl fragt beim nächsten Treffen seinen Stubstutor Bernd, ob es ein solches Tischkicker Treffen am HPI gibt
+Neulich bei Stubs...
+
+Carl:
+
+Hey ob es ein solches Tischkicker Treffen am HPI gibt
 
 Bernd:
 
@@ -118,3 +122,13 @@ Off:
 Carl hatte in den letzten Tagen viel Spaß am Spiel und praktisch keinen Organisationsaufwand. 
 Mit Sportify kann Carl kinderleicht coole Events organisieren.
 Die guten Erfahrungen der letzten Tage haben Carl dazu überzeugt, dass Sportify die richtige Plattform für seine Tischkickerliga ist. So erstellt er mit wenigen Klicks nun eine Tischkickerliga mit schweizer System, an der all Studenten des HPIs herzlich eingeladen sind mitzuspielen.
+
+
+## Vorbereiten
+
+* Schilder: Bernd Stubstutor, Carl Ersti
+* 
+
+## Match demos
+
+Spiel anfangen, freezen und dann 5 min später ... Ergebnisse eintragen
