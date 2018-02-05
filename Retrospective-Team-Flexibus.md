@@ -24,7 +24,7 @@
 - Spät angefangen --> früher anfangen
 - failende Tests, ohne dass man was dran geändert hat --> in Code Review besser gucken, ob die Tests robust sind
 
-## 31.01.18 (auch in Hinblick auf's nächste Softwareentwicklungsprojekt)
+## 31.01.18 (Letzter Sprint und Rückblick auf Scrum im gesamten Projekt, was würden wir im nächsten Projekt anders machen?)
 #### + 
 - früher angefangen, aber durch Blocker war das dann trotzdem nicht so erfolgreich
 - ernsthaftes Planning ist gut +1
@@ -32,15 +32,15 @@
 - guter letzter Sprint
 - guter Scrum Master
 - SM und PO als Firewall
-- PO: immer viele User Stories ins Sprint Backlog genommen und auch geschafft
-- PO: Gelernt: Wie schreibt man eine User Story? Annahmen ausräumen
+- vom PO: immer viele User Stories ins Sprint Backlog genommen und auch geschafft
+- vom PO: Gelernt: Wie schreibt man eine User Story? Annahmen ausräumen
 
 #### - 
 - Dependencies in diesem Sprint
-- PO-Review-Treffen hat nicht funktioniert --> individuelle Absprachen treffen
+- PO-Review-Treffen ein paar Tage vorm Review hat nicht funktioniert --> individuelle Absprachen treffen
 - Überschätzung des Aufwands in diesem Sprint
 - User Stories sollten sich durch's gesamte System ziehen bei nächstem Projekt
 - Dev übernimmt aus seiner Sicht nur begrenzte Verantwortung (kam eher schlecht an)
 - Scrum-Overhead durch Meetings
-- Senior-Entwickler mit Erfahrung reinholen zum Schätzen beim nächsten Team
-- PO: eigene Entwicklungsumgebung oder mehr Deployments, um immer den aktuellen Stand testen zu können
+- Senior-Entwickler mit Erfahrung reinholen zum Schätzen beim nächsten Team, die meisten von uns haben davor nie Rails gemacht
+- PO: eigene Entwicklungsumgebung oder mehr Deployments, um immer den aktuellen Stand der WIP-Features testen zu können
