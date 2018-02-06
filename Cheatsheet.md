@@ -1,5 +1,5 @@
 ## Benennung der Branches
-\<Teamname>/#\<issue nr>/\<feature-name>
+\<teamname>/#\<issue nr>/\<feature-name>
 
 ## Bennenung der Commits
 - Erstes Wort groß
