@@ -127,7 +127,9 @@ Die guten Erfahrungen der letzten Tage haben Carl dazu überzeugt, dass Sportify
 ## Vorbereiten
 
 * Schilder: Bernd Stubstutor, Carl Ersti
-* 
+* Demoaccounts für Stubsgruppe Blau (Carls Freunde) die dann zum Richtigen Zeitpunkt Events joinen oder von Carl dem Volleyball Team hinzugefügt werden
+* Demo Events RanglisteTischtennis Bernd, Beachvolleyball Turnier, Andere Events und Teams, dass Plattform lebendig aussieht
+* Bernds account mit Bild, Einstellungen, und beigetretenen Events und Teams
 
 ## Match demos
 
