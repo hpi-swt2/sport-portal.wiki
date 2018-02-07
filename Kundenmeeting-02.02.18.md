@@ -13,7 +13,7 @@
   - Feedback  Präsentation
 
 ## Beschlüsse
-  - Labels auf der Eventseite sind etwas klein
+  - Labels auf der Event/Teamseite sind etwas klein
     - Diese sollen noch angepasst werden
   - Label Teilnehmeranzahl ist unintuitiv wenn man keine Anzahl eingibt
     - Daher soll es in Teilnehmerlimit umbenannt werden
@@ -38,9 +38,8 @@
   - Auf der Eventübersichtsseite fehlt noch der Eventtyp
   - Wenn wir die Kacheln der Eventseite noch verändern soll der Eventtpy direkt mit ergänzt werden
   - Unter Events Kacheln: Anmeldefrist + Max. Spieleranzahl
-  - Labels und Inputtext - größer machen (in Formen)
-  - "Teilnehmeranzahl" umbenennen in "Teilnehmerlimit"
-  - Design von "erweitert" in Formular - bearbeiten
+  - "Teilnehmeranzahl" umbenennen in "Maximale Teilnehmerzahl"
+  - Design von "erweitert" in Create Event Formular bearbeiten (Rahmen um Punkteeinteilung Gewinner/Verlierer passt nicht zum Design)
   - Event Page - Design machen
-  - Bildergröße für Kacheln optimieren
- - "Benachrichtigseinstellungen" wandern in "Profil bearbeiten"
+  - Bildergröße für Kacheln optimieren (sollen schneller laden)
+ - "Benachrichtigseinstellungen" sollen in "Profil bearbeiten" wandern
