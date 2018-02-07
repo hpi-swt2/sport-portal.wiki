@@ -116,3 +116,43 @@
 > Viel Erfolg beim Sport!
 >`Hier` (direct link to the match) kannst du die Ergebnisse eintragen.
 >`Link to the event`
+
+### Profil-Emails:
+
+1. Welcome e-mail / new address-email:
+
+>**Subject:** 
+>Anleitung zur Bestätigung Deines Accounts
+
+>**Text:**
+>Willkommen `Vorname`!
+>Folgen Sie dem untenstehenden Link, um Ihr Konto zu bestätigen: `Mein Konto bestätigen (link)`
+
+2. E-mail changed:
+
+>**Subject:**
+>Deine E-Mail wurde geändert
+
+>**Text:**
+>Hallo `Vorname`!
+>Deine E-Mail wurde von `oldmail` zu `newmail` geändert.
+>Wenn du das nicht selber gemacht hast, solltest du dein Passwort ändern.
+
+3. password changed
+>**Subject:**
+>Passwort wurde geändert
+
+>**Text:**
+>Hallo `Vorname`!
+>Dein Passwort wurde geändert.
+"Anleitung um Dein Passwort zurückzusetzen"
+
+4. password reset email
+>**Subject:**
+>Anleitung um Dein Passwort zurückzusetzen
+
+>**Text:**
+>Hallo `Vorname`!
+>Über den folgenden Link kannst du dein Passwort ändern: `Mein Passwort ändern (link)`
+>Wenn du diese E-Mail nicht angefordert hast, dann ignoriere sie bitte.
+>Dein Passwort wird sich nicht ändern, bis du auf den Link klickst und ein neues Passwort eingibst.
