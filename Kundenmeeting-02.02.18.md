@@ -66,3 +66,53 @@
 > Viel Erfolg beim Spielen!
 > Sportify Team
 
+#### Event
+1. Event start/cancel/finish
+
+> **Subject:** Dein Event hat gestartet/wurde abgesagt/wurde abgeschlossen
+
+> **Text:**
+> Hallo `user name`,
+> das Event `event name` hat gestartet (wurde abgesagt/ wurde abgeschlossen).
+> Viel Erfolg beim Training!
+> `event link`
+
+#### Match
+
+1. a scheduled match
+> **Subject:** Dein Match wurde geplant
+
+> **Text:**
+> Hallo `user name`,
+> dein Spiel gegen `oponent team` in `event name` findet bald statt.
+> Wann? `date` `time`
+> Wo? `place`
+> Viel Erfolg beim Sport!
+>`Hier` (direct link to the match) kannst du die Ergebnisse eintragen.
+>`Link to the event`
+
+2. a canceled match
+
+> **Subject:** Dein Match wurde abgesagt
+
+> **Text:**
+> Hallo `user name`,
+> dein Spiel gegen `oponent team` in `event name` wurde abgesagt.
+> Wann? `date` `time`
+> Wo? `place`
+> Viel Erfolg!
+>`Hier` (direct link to the match) kannst du die Änderungen vornehmen.
+>`Link to the event`
+
+3. a postponed match
+
+> **Subject:** Dein Match wurde verschoben
+
+> **Text:**
+> Hallo `user name`,
+> dein Spiel gegen `oponent team` in `event name` wurde verschoben.
+> Wann? `date` `time`
+> Wo? `place`
+> Viel Erfolg beim Sport!
+>`Hier` (direct link to the match) kannst du die Ergebnisse eintragen.
+>`Link to the event`
