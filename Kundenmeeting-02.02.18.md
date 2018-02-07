@@ -145,7 +145,6 @@
 >**Text:**
 >Hallo `Vorname`!
 >Dein Passwort wurde geändert.
-"Anleitung um Dein Passwort zurückzusetzen"
 
 4. password reset email
 >**Subject:**
