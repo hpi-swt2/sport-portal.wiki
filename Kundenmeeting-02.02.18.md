@@ -43,3 +43,26 @@
   - Event Page - Design machen
   - Bildergröße für Kacheln optimieren (sollen schneller laden)
  - "Benachrichtigseinstellungen" sollen in "Profil bearbeiten" wandern
+
+## Texte für E-Mail Benachrichtigungen
+#### Team 
+1. Join team
+
+> **Subject:** Du bist dem Team `team name` beigetreten
+
+> **Text:**
+> Hallo `user name`,
+> du bist dem Team `team link` beigetreten.
+> Viel Erfolg beim Sport!
+> Sportify Team
+
+2. Team is registered by some event
+
+> **Subject:** Dein Team `team name` nimmt jetzt an dem Event `event name` teil
+
+> **Text:**
+> Hallo `user name`,
+> dein Team `team link` nimmt jetzt an dem Event  `event name` teil.
+> Viel Erfolg beim Spielen!
+> Sportify Team
+
